@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shatterforge – physics destruction sandbox for Windows and Mac</title>
+<meta name="description" content="Shatterforge is a free physics destruction sandbox for Windows and Mac. Cars, airliners and a whole city are built from real parts, and they come apart like the real thing.">
+<meta name="theme-color" content="#0b0d10">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shatterforge">
+<meta property="og:title" content="Shatterforge – physics destruction sandbox">
+<meta property="og:description" content="Free for Windows and Mac. Cars, airliners and a whole city built from real parts, and they come apart like the real thing.">
+<meta property="og:url" content="https://damirlg666-lang.github.io/shatterforge/">
+<meta property="og:image" content="https://damirlg666-lang.github.io/shatterforge/images/hero.jpg">
+<meta property="og:image:width" content="950">
+<meta property="og:image:height" content="350">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 1.5 29 11.5 23.5 30h-15L3 11.5z' fill='%23ff7a1a'/%3E%3Cpath d='M16 1.5 13.5 13 3 11.5zM13.5 13l10 17h-6z' fill='%23ffb347'/%3E%3Cpath d='M13.5 13 29 11.5M13.5 13 8.5 30' fill='none' stroke='%230b0d10' stroke-width='1.4'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #0b0d10; --bg2: #101419; --panel: #151a20; --panel2: #1b2129; --line: #27303a;
+  --text: #ebe8e4; --soft: #cdc8c1; --muted: #a6adb6; --accent: #ff7a1a; --accent2: #ffb347; --ink: #160a02;
+  --radius: 14px; --max: 1120px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: var(--accent2); }
+a:hover { color: #ffd08a; }
+:focus-visible { outline: 3px solid var(--accent2); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 20; background: var(--accent); color: var(--ink); padding: 8px 14px; border-radius: 8px; font-weight: 700; }
+.skip:focus { left: 8px; }
+
+/* top bar */
+.top { position: sticky; top: 0; z-index: 10; background: rgba(11, 13, 16, .85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 24px; height: 60px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; letter-spacing: .14em; font-size: 15px; }
+.brand:hover { color: var(--text); }
+.brand svg { width: 26px; height: 26px; }
+.top nav { margin-left: auto; display: flex; gap: 4px; }
+.top nav a { color: var(--muted); text-decoration: none; padding: 6px 12px; border-radius: 8px; font-size: 15px; }
+.top nav a:hover { color: var(--text); background: var(--panel); }
+.top nav a.get { color: var(--ink); background: var(--accent); font-weight: 700; }
+.top nav a.get:hover { background: var(--accent2); }
+@media (max-width: 640px) { .top nav a:not(.get) { display: none; } }
+
+/* hero */
+.hero {
+  padding: 72px 0 8px; text-align: center;
+  background:
+    radial-gradient(60% 55% at 50% 0%, rgba(255, 122, 26, .18), transparent 70%),
+    radial-gradient(35% 40% at 88% 25%, rgba(255, 179, 71, .07), transparent 70%),
+    linear-gradient(180deg, var(--bg2), var(--bg));
+}
+.kicker { display: inline-block; margin: 0 0 18px; padding: 5px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 14px; background: rgba(21, 26, 32, .6); }
+h1 { margin: 0; font-size: clamp(2.6rem, 9vw, 5.6rem); line-height: 1; font-weight: 900; letter-spacing: .06em; }
+h1 span { color: var(--accent); }
+.lead { max-width: 690px; margin: 20px auto 0; font-size: clamp(1.05rem, 2.2vw, 1.25rem); color: var(--soft); }
+.dl { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 34px 0 14px; }
+.btn {
+  display: flex; align-items: center; gap: 14px; min-width: 290px; padding: 14px 22px; border-radius: 12px;
+  text-decoration: none; text-align: left; border: 1px solid var(--line); background: var(--panel); color: var(--text);
+  transition: transform .15s, background .15s, border-color .15s;
+}
+.btn:hover { transform: translateY(-2px); border-color: #3a4552; background: var(--panel2); color: var(--text); }
+.btn svg { width: 26px; height: 26px; flex: none; }
+.btn b { display: block; font-size: 18px; line-height: 1.25; }
+.btn small { display: block; color: var(--muted); font-size: 13.5px; }
+.btn.primary { background: linear-gradient(180deg, #ff8a2e, #f26a0c); border-color: transparent; color: var(--ink); }
+.btn.primary small { color: #3d1d05; }
+.btn.primary:hover { background: linear-gradient(180deg, #ff9a48, #ff7a1a); color: var(--ink); }
+.fine { margin: 0 auto; max-width: 640px; color: var(--muted); font-size: 14px; }
+.hero-shot { margin: 44px auto 0; max-width: 950px; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); box-shadow: 0 30px 80px -20px rgba(255, 122, 26, .25), 0 20px 50px rgba(0, 0, 0, .6); }
+.hero-shot img { width: 100%; height: auto; }
+
+/* sections */
+section { padding: 64px 0; }
+main > section + section { border-top: 1px solid #161b21; }
+h2 { margin: 0 0 8px; font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.2; }
+.sub { margin: 0 0 28px; color: var(--muted); max-width: 740px; }
+
+/* screenshots */
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.shot { position: relative; display: block; border-radius: 12px; overflow: hidden; background: var(--panel); border: 1px solid var(--line); }
+.shot img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; transition: transform .35s; }
+.shot:hover img { transform: scale(1.03); }
+.shot span { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 12px 9px; font-size: 14px; line-height: 1.35; color: #fff; background: linear-gradient(transparent, rgba(0, 0, 0, .8)); }
+.shot.big { grid-column: span 2; grid-row: span 2; }
+.shot.big img { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; }
+.shot.big span { font-size: 15.5px; padding: 40px 16px 12px; }
+@media (max-width: 760px) {
+  .gallery { grid-template-columns: 1fr 1fr; }
+  .shot.big { grid-row: auto; aspect-ratio: 2 / 1; }
+}
+@media (max-width: 480px) {
+  .gallery { grid-template-columns: 1fr; }
+  .shot.big { grid-column: auto; }
+}
+
+/* features */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 20px; }
+.card h3 { margin: 0 0 6px; font-size: 19px; }
+.card h3::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 11px; background: var(--accent); border-radius: 2px; transform: translateY(-2px) rotate(45deg); }
+.card p { margin: 0; color: var(--soft); }
+.extra { margin: 22px 0 0; color: var(--muted); max-width: 900px; }
+
+/* install */
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
+.os { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; min-width: 0; }
+.os h3 { margin: 0 0 2px; font-size: 21px; }
+.os .req { margin: 0 0 14px; color: var(--muted); font-size: 14.5px; }
+.os ol { margin: 0; padding-left: 22px; }
+.os li { margin: 0 0 10px; }
+.os li::marker { color: var(--accent); font-weight: 700; }
+kbd { font: 600 13px/1 ui-monospace, Consolas, "SF Mono", Menlo, monospace; background: var(--panel2); border: 1px solid #36404b; border-bottom-width: 2px; border-radius: 5px; padding: 2px 6px; color: var(--text); white-space: nowrap; }
+.cmd { display: flex; align-items: stretch; margin: 10px 0 8px; border: 1px solid #36404b; border-radius: 10px; overflow: hidden; background: #0a0c0f; }
+.cmd code { flex: 1; min-width: 0; padding: 12px 14px; font: 13.5px/1.5 ui-monospace, Consolas, "SF Mono", Menlo, monospace; color: #ffd9b0; overflow-x: auto; white-space: nowrap; }
+.cmd button { flex: none; border: 0; border-left: 1px solid #36404b; background: var(--panel2); color: var(--text); font-family: inherit; font-size: 14px; font-weight: 600; padding: 0 16px; cursor: pointer; }
+.cmd button:hover { background: #26303a; }
+.note { margin: 14px 0 0; padding: 10px 14px; border-left: 3px solid var(--accent); background: rgba(255, 122, 26, .07); border-radius: 0 8px 8px 0; color: var(--soft); font-size: 14.5px; }
+
+/* controls */
+.keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.keys table { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.keys caption { caption-side: top; text-align: left; font-weight: 700; font-size: 18px; padding: 0 0 8px; }
+.keys th, .keys td { padding: 8px 14px; border-top: 1px solid var(--line); vertical-align: top; font-size: 14.5px; text-align: left; }
+.keys tr:first-child th, .keys tr:first-child td { border-top: 0; }
+.keys th { white-space: nowrap; font-weight: 600; width: 42%; }
+.keys td { color: var(--soft); }
+
+footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
+footer a { color: var(--muted); }
+footer a:hover { color: var(--text); }
+
+/* screenshot viewer */
+dialog.viewer { border: 0; padding: 0; background: transparent; width: 100%; max-width: min(1180px, 94vw); color: var(--text); }
+dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
+.viewer figure { margin: 0; }
+.viewer img { width: 100%; height: auto; max-height: 80vh; object-fit: contain; border-radius: 10px; }
+.viewer figcaption { margin-top: 10px; text-align: center; color: var(--soft); }
+.viewer button { position: fixed; border: 0; width: 46px; height: 46px; border-radius: 50%; background: rgba(21, 26, 32, .9); color: var(--text); font-size: 26px; line-height: 1; cursor: pointer; }
+.viewer button:hover { background: var(--accent); color: var(--ink); }
+.viewer .x { top: 16px; right: 16px; }
+.viewer .prev { left: 14px; top: 50%; transform: translateY(-50%); }
+.viewer .next { right: 14px; top: 50%; transform: translateY(-50%); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#download">Skip to the download</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Shatterforge, back to the top">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 29 11.5 23.5 30h-15L3 11.5z" fill="#ff7a1a"/><path d="M16 1.5 13.5 13 3 11.5zM13.5 13l10 17h-6z" fill="#ffb347"/><path d="M13.5 13 29 11.5M13.5 13 8.5 30" fill="none" stroke="#0b0d10" stroke-width="1.4"/></svg>
+      SHATTERFORGE
+    </a>
+    <nav aria-label="Sections">
+      <a href="#screens">Screenshots</a>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#controls">Controls</a>
+      <a class="get" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Free · Windows and Mac · Version 1.0</p>
+      <h1>SHATTER<span>FORGE</span></h1>
+      <p class="lead">A physics destruction sandbox. Cars, airliners and a whole city are built from real parts, and they come apart like the real thing. Drive, fly and crash, and let the physics decide what breaks.</p>
+      <div class="dl" id="download">
+        <a class="btn primary" data-os="win" href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Windows.zip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          <span><b>Download for Windows</b><small>32 MB · Windows 10 or 11, 64-bit</small></span>
+        </a>
+        <a class="btn" data-os="mac" href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Mac.zip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+          <span><b>Download for Mac</b><small>40 MB · macOS 12 or newer, Apple silicon or Intel</small></span>
+        </a>
+      </div>
+      <p class="fine" id="dl-note">No installer: unzip and play. The first time you open it takes one extra step, see <a href="#install">Install</a>. <span style="white-space: nowrap">Updated 3 December 2026.</span></p>
+      <figure class="hero-shot"><img src="images/hero.jpg" width="950" height="350" alt="The Shatterforge wide-body airliner on the ground"></figure>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <p class="sub">Straight from the game. Click one to see it full size.</p>
+      <div class="gallery">
+        <a class="shot big" href="images/hard-landing.jpg"><img src="images/hard-landing.jpg" width="1080" height="580" loading="lazy" alt="A twin-engine airliner on the runway after a hard landing, its rear fuselage broken away, fire and debris around it"><span>A hard landing: the rear fuselage breaks off and fire breaks out</span></a>
+        <a class="shot" href="images/crash-wall.jpg"><img src="images/crash-wall.jpg" width="952" height="364" loading="lazy" style="object-position: 85% 50%" alt="A red car crumpled against a concrete wall"><span>Into a concrete wall: the front crumples and parts break away</span></a>
+        <a class="shot" href="images/crash-pole.jpg"><img src="images/crash-pole.jpg" width="891" height="429" loading="lazy" alt="A red car with a pole driven into its side"><span>Side impact on a pole</span></a>
+        <a class="shot" href="images/twinjet.jpg"><img src="images/twinjet.jpg" width="1080" height="720" loading="lazy" alt="The twin-engine airliner on the runway"><span>The twin-engine airliner, 156 on board, on the 2 km runway</span></a>
+        <a class="shot" href="images/city.jpg"><img src="images/city.jpg" width="1080" height="720" loading="lazy" alt="The city seen from above, a grid of streets and buildings by the sea"><span>The city: about 400 buildings, every one breakable part by part</span></a>
+        <a class="shot" href="images/cars.jpg"><img src="images/cars.jpg" width="1080" height="720" loading="lazy" alt="Four cars parked on the grass"><span>A few of the twelve vehicles, parked and ready</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>What's in it</h2>
+      <p class="sub">The crashes aren't animations. Each one plays out from the forces involved, so no two turn out the same.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Cars that crumple</h3>
+          <p>Cars and trucks are built on a real frame: rails, bumper beams, pillars and engine mounts, as strong as the real structure. Fronts fold, doors swing open, parts fly off and engines tear loose, and the cabin decides who survives.</p>
+        </article>
+        <article class="card">
+          <h3>Airliners that break apart</h3>
+          <p>A twin-engine and a four-engine airliner made of fuselage sections, wings, engines and landing gear that bend and break anywhere, with passengers in every section. Fly one yourself, or watch a crash scenario and take the controls to try to save it.</p>
+        </article>
+        <article class="card">
+          <h3>An island to wreck</h3>
+          <p>A 2 km runway, a harbour, villages, forests, mountains, a highway and a city of about 400 buildings, all of it breakable. Glass towers shatter, explosions dig craters and heavy wreckage ploughs furrows in the ground.</p>
+        </article>
+        <article class="card">
+          <h3>Twelve vehicles</h3>
+          <p>Sedan, sports car, pickup, off-roader, cargo truck, battle tank, light aircraft, fighter jet, speedboat and patrol ship, plus the two airliners. Each one has a real engine and gearbox, tyres, aerodynamics, buoyancy or armour.</p>
+        </article>
+        <article class="card">
+          <h3>Weapons and explosives</h3>
+          <p>Ten weapons and tools, from a pistol to a .50 rifle, a rocket launcher, grenades, C4 and a sledgehammer. Bullets have real mass, calibre and drag, and every blast is worked out from the size of the charge.</p>
+        </article>
+        <article class="card">
+          <h3>Build your own</h3>
+          <p>Press <kbd>G</kbd> to build a vehicle from parts, save it as a blueprint and drive it into something.</p>
+        </article>
+      </div>
+      <p class="extra">Crash scenarios include a landing gear collapse, a truck on the runway, a ditching in the sea, an engine fire, a wing failure in turbulence, and car crashes from a head-on to a pile-up in fog. Slow motion and pause let you watch every piece.</p>
+    </div>
+  </section>
+
+  <section id="install">
+    <div class="wrap">
+      <h2>Install</h2>
+      <p class="sub">There's no installer: download, unzip and play. The game isn't signed with a paid certificate, so Windows and macOS ask before opening it the first time.</p>
+      <div class="two">
+        <div class="os">
+          <h3>Windows</h3>
+          <p class="req">Windows 10 or 11, 64-bit · 32 MB</p>
+          <ol>
+            <li><a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Windows.zip">Download Shatterforge-Windows.zip</a>, right-click it and choose <b>Extract All</b>.</li>
+            <li>Open the <b>Shatterforge</b> folder and double-click <b>Shatterforge</b> (Shatterforge.exe).</li>
+            <li>If Windows says <i>Windows protected your PC</i>, click <b>More info</b>, then <b>Run anyway</b>.</li>
+          </ol>
+          <p class="note">Keep all the files in the folder together: the game needs them.</p>
+        </div>
+        <div class="os">
+          <h3>Mac</h3>
+          <p class="req">macOS 12 Monterey or newer, Apple silicon or Intel · 40 MB</p>
+          <ol>
+            <li><a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Mac.zip">Download Shatterforge-Mac.zip</a> and double-click it to unzip.</li>
+            <li>Drag <b>Shatterforge</b> into your <b>Applications</b> folder.</li>
+            <li>Open <b>Terminal</b> (Applications › Utilities), paste this line and press Return. You only need to do this once:
+              <div class="cmd"><code id="mac-cmd">xattr -cr /Applications/Shatterforge.app &amp;&amp; codesign --force --deep -s - /Applications/Shatterforge.app</code><button type="button" data-copy="mac-cmd">Copy</button></div>
+              It clears the <i>downloaded from the internet</i> flag and signs the app on your Mac. Without it, macOS won't open the game and may say it's damaged.</li>
+            <li>Double-click <b>Shatterforge</b> in Applications.</li>
+          </ol>
+          <p class="note">The Mac version is new and hasn't been tested on a real Mac yet. If it doesn't start, please <a href="https://github.com/damirlg666-lang/shatterforge/issues">report it</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="controls">
+    <div class="wrap">
+      <h2>Controls</h2>
+      <p class="sub">Press <kbd>F1</kbd> in the game for the full list (<kbd>fn</kbd>+<kbd>F1</kbd> on most Mac keyboards). On a Mac trackpad, click with two fingers for the right mouse button.</p>
+      <div class="keys">
+        <table>
+          <caption>On foot</caption>
+          <tbody>
+            <tr><th><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></th><td>Move (<kbd>Shift</kbd> sprint, <kbd>Space</kbd> jump)</td></tr>
+            <tr><th>Mouse</th><td>Look</td></tr>
+            <tr><th><kbd>1</kbd>–<kbd>0</kbd>, scroll</th><td>Choose a weapon or tool</td></tr>
+            <tr><th>Left / right click</th><td>Fire / aim (or grab and throw)</td></tr>
+            <tr><th><kbd>E</kbd></th><td>Get in or out of a vehicle</td></tr>
+            <tr><th><kbd>Tab</kbd> or <kbd>Esc</kbd></th><td>Menu: vehicles, airliners, crash scenarios, teleports</td></tr>
+            <tr><th><kbd>G</kbd></th><td>Vehicle builder</td></tr>
+            <tr><th><kbd>T</kbd> / <kbd>P</kbd></th><td>Slow motion / pause</td></tr>
+            <tr><th><kbd>N</kbd></th><td>Fly freely (noclip)</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Driving</caption>
+          <tbody>
+            <tr><th><kbd>W</kbd> / <kbd>S</kbd></th><td>Throttle, brake and reverse</td></tr>
+            <tr><th><kbd>A</kbd> / <kbd>D</kbd></th><td>Steer</td></tr>
+            <tr><th><kbd>Space</kbd></th><td>Handbrake</td></tr>
+            <tr><th>Mouse</th><td>Look; turrets and guns follow it</td></tr>
+            <tr><th>Left / right click</th><td>Fire the vehicle's weapons</td></tr>
+            <tr><th><kbd>V</kbd></th><td>Third person or cockpit view</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Flying</caption>
+          <tbody>
+            <tr><th><kbd>Shift</kbd> / <kbd>Ctrl</kbd></th><td>Throttle up / down</td></tr>
+            <tr><th><kbd>W</kbd> / <kbd>S</kbd></th><td>Pitch (<kbd>S</kbd> pulls the nose up)</td></tr>
+            <tr><th><kbd>A</kbd> <kbd>D</kbd>, <kbd>Q</kbd> <kbd>E</kbd></th><td>Roll, yaw</td></tr>
+            <tr><th><kbd>Space</kbd></th><td>Wheel brakes</td></tr>
+            <tr><th><kbd>F</kbd></th><td>Flight assist</td></tr>
+            <tr><th><kbd>G</kbd>, <kbd>Z</kbd> / <kbd>X</kbd></th><td>Airliners: landing gear, flaps up / down</td></tr>
+            <tr><th><kbd>C</kbd>, <kbd>R</kbd>, <kbd>J</kbd></th><td>Airliners: spoilers, reverse thrust (hold), autopilot</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Shatterforge 1.0, made with Unity. Every model, texture and sound in the game is generated by code.</span>
+    <span><a href="https://github.com/damirlg666-lang/shatterforge/releases">All downloads</a> · <a href="https://github.com/damirlg666-lang/shatterforge/issues">Report a problem</a></span>
+  </div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Screenshot">
+  <button class="x" type="button" aria-label="Close">×</button>
+  <button class="prev" type="button" aria-label="Previous screenshot">‹</button>
+  <button class="next" type="button" aria-label="Next screenshot">›</button>
+  <figure><img src="images/hero.jpg" alt=""><figcaption></figcaption></figure>
+</dialog>
+
+<script>
+(function () {
+  // Put the download for this computer first. Phones and tablets keep both, with a note.
+  var ua = navigator.userAgent || '';
+  var uad = navigator.userAgentData;
+  var platform = (uad && uad.platform) || navigator.platform || '';
+  var mobile = (uad && uad.mobile) || /Android|iPhone|iPad|iPod/i.test(ua);
+  var box = document.getElementById('download');
+  if (!mobile && /Mac/i.test(platform)) {
+    var win = box.querySelector('[data-os="win"]'), mac = box.querySelector('[data-os="mac"]');
+    win.classList.remove('primary');
+    mac.classList.add('primary');
+    box.insertBefore(mac, win);
+  } else if (mobile) {
+    document.getElementById('dl-note').insertAdjacentText('afterbegin', 'Shatterforge runs on Windows and Mac computers, not on phones or tablets. ');
+  }
+
+  // Copy the Mac Terminal line
+  function select(el) {
+    var r = document.createRange(); r.selectNodeContents(el);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function (b) {
+    b.addEventListener('click', function () {
+      var code = document.getElementById(b.getAttribute('data-copy'));
+      var say = function (t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copy'; }, 2500); };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(code.textContent).then(function () { say('Copied'); }, function () { select(code); say('Press ⌘C'); });
+      } else { select(code); say('Press ⌘C'); }
+    });
+  });
+
+  // Screenshot viewer
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot'));
+  var dlg = document.getElementById('viewer');
+  if (!dlg || typeof dlg.showModal !== 'function') return;
+  var img = dlg.querySelector('img'), cap = dlg.querySelector('figcaption'), at = 0;
+  function show(i) {
+    at = (i + shots.length) % shots.length;
+    var a = shots[at];
+    img.src = a.getAttribute('href');
+    img.alt = a.querySelector('img').alt;
+    cap.textContent = a.querySelector('span').textContent;
+  }
+  shots.forEach(function (a, i) {
+    a.addEventListener('click', function (e) { e.preventDefault(); show(i); dlg.showModal(); });
+  });
+  dlg.querySelector('.x').addEventListener('click', function () { dlg.close(); });
+  dlg.querySelector('.prev').addEventListener('click', function () { show(at - 1); });
+  dlg.querySelector('.next').addEventListener('click', function () { show(at + 1); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  dlg.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
+  });
+})();
+</script>
+</body>
+</html>
