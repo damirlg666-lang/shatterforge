@@ -1,0 +1,103 @@
+{
+    "format":  1,
+    "version":  "1.1",
+    "date":  "2026-12-22",
+    "windows":  {
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Windows.zip",
+                    "size":  33944525,
+                    "sha256":  "c364b116e5f2dcc6c17861a01c8c7fe0bb9df44b726a7065ac93fa268d3986d1",
+                    "unpacked":  91383842
+                },
+    "mac":  {
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Mac.zip",
+                "size":  42532538,
+                "sha256":  "ed4e9b91a36d241191a8fe5e091219276e31a0a8d3b462469bac65c198e7fb35",
+                "unpacked":  109071077
+            },
+    "launcher":  {
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Launcher.exe",
+                     "size":  363520,
+                     "sha256":  "0399c56969b1e2adb6c44ffd28eb78e7eed258c2d9c8da1a528ac2b2064f13d5",
+                     "version":  "1.0.0.0"
+                 },
+    "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/su27.jpg",
+                         "sha256":  "2d92e8bebd2858b99854b40e5951d1debca451ad0efb116c8591e1287b66275e",
+                         "caption":  "The new Su-27"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/sports-car.jpg",
+                         "sha256":  "4c5f02dce4eed77dcf0eac6de8eeeb7b5fcc42dabd17669c8decb33daf1f6823",
+                         "caption":  "The cars have new bodies"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/car-bent.jpg",
+                         "sha256":  "da37a80af06f737cd18b62bd36b273f5f39a268c3bfe97b0b9a695292af72467",
+                         "caption":  "Soft bodies: the whole car bends and stays bent"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/twinjet.jpg",
+                         "sha256":  "2ee04b47a258ba68373d89b80ae167a7be12cd2166072321678f0601d55b4a02",
+                         "caption":  "The twin-engine airliner on the 2 km runway"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/hard-landing.jpg",
+                         "sha256":  "168d59c596c9e30e7f5f464dfc9271597e832a8182bf6f88109e965541a26ffa",
+                         "caption":  "A hard landing: the rear fuselage breaks off and fire breaks out"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/city.jpg",
+                         "sha256":  "9c59d39abd773fcde6781c79f00506a7134f25601a106444a0abbbe52865dca8",
+                         "caption":  "The city, where every building breaks part by part"
+                     }
+                 ],
+    "news":  [
+                 {
+                     "version":  "1.1",
+                     "date":  "2026-12-22",
+                     "title":  "Fighters, multiplayer and cars that bend",
+                     "items":  [
+                                   {
+                                       "title":  "F-15 and Su-27",
+                                       "text":  "Two new fighters modelled on the real aircraft, inside and out."
+                                   },
+                                   {
+                                       "title":  "Multiplayer",
+                                       "text":  "Up to 8 players: one hosts, the others join. Press Tab, then Multiplayer."
+                                   },
+                                   {
+                                       "title":  "Walk through the airliners",
+                                       "text":  "Open the doors, step inside and walk the cabin. Both airliners have new noses too."
+                                   },
+                                   {
+                                       "title":  "Cars that bend",
+                                       "text":  "New car models with soft bodies: the whole car bends and twists, and stays bent."
+                                   },
+                                   {
+                                       "title":  "Better crashes",
+                                       "text":  "Flying metal, thrown earth, burning fuel, standing smoke and a shaking camera."
+                                   },
+                                   {
+                                       "title":  "New scenarios",
+                                       "text":  "A dogfight, a gear-up landing, a motorway pile-up, a level crossing, a bus jump, a demolition and more."
+                                   },
+                                   {
+                                       "title":  "True noclip",
+                                       "text":  "Press N to fly freely, straight through anything."
+                                   }
+                               ]
+                 },
+                 {
+                     "version":  "1.0",
+                     "date":  "2026-12-04",
+                     "title":  "First release",
+                     "items":  [
+                                   {
+                                       "title":  "",
+                                       "text":  "Cars, airliners, weapons and a whole island built from real parts that break like the real thing."
+                                   }
+                               ]
+                 }
+             ]
+}
