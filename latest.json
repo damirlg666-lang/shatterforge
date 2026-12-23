@@ -1,30 +1,50 @@
 {
     "format":  1,
-    "version":  "1.2",
-    "date":  "2026-12-22",
+    "version":  "1.3",
+    "date":  "2026-12-23",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Windows.zip",
-                    "size":  33944862,
-                    "sha256":  "db30a128adcc158b3a92ea5b686e9dd1d06e7bc837ab03f260290fecc0f8b374",
-                    "unpacked":  91384866
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.3/Shatterforge-Windows.zip",
+                    "size":  33967318,
+                    "sha256":  "3d9539d71200a57f8e295421e3f98c5f2de2a97477e6fded5def41487c255f1b",
+                    "unpacked":  91442722
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Mac.zip",
-                "size":  42532877,
-                "sha256":  "a679901db8f065926d334a1065632eea80e2fdc2ff287fd1e7a0e7fe7bb8028a",
-                "unpacked":  109072101
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.3/Shatterforge-Mac.zip",
+                "size":  42555325,
+                "sha256":  "d841bacbb5c77155d8d15372ead05ed1657c2098050f4f0276cc8bd24b46bcef",
+                "unpacked":  109129957
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.3/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "0399c56969b1e2adb6c44ffd28eb78e7eed258c2d9c8da1a528ac2b2064f13d5",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
                      {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
+                         "sha256":  "93eb55b9e26474f4194fdedf65f38a6281c251224e83020c97e655d74d691199",
+                         "caption":  "The new F-14 with its wings swept back"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/su25.jpg",
+                         "sha256":  "9614c56ee7ad5b9e1022a0ba3c7a6d0dd919d99082de4f716f76e7770cc0adae",
+                         "caption":  "The new Su-25 with its rocket pods and bombs"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b757.jpg",
+                         "sha256":  "de7260a1435bbe2fe4df483983e99c7742df42dce8ffc4524d51569c2498bb11",
+                         "caption":  "The new Boeing 757"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b757-cabin.jpg",
+                         "sha256":  "6411fb3863f49415bf96b97e09724f0e7fc20dd19ac5a586037efcce136fa6b6",
+                         "caption":  "Inside the 757: walk from the doors to the flight deck"
+                     },
+                     {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/su27.jpg",
-                         "sha256":  "2d92e8bebd2858b99854b40e5951d1debca451ad0efb116c8591e1287b66275e",
-                         "caption":  "The new Su-27"
+                         "sha256":  "b32b5ce8a76774f1cbfc1fead34a428d85fa241ddc040df7a0e5c2d562616ed1",
+                         "caption":  "The Su-27, now closer to the real one"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/sports-car.jpg",
@@ -53,6 +73,41 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.3",
+                     "date":  "2026-12-23",
+                     "title":  "Su-25, F-14 and Boeing 757",
+                     "items":  [
+                                   {
+                                       "title":  "Su-25",
+                                       "text":  "A tough ground-attack jet with a 30 mm cannon, bombs, missiles and rocket pods. Press B with nothing to aim at to fire a burst of rockets."
+                                   },
+                                   {
+                                       "title":  "F-14",
+                                       "text":  "The wings sweep back by themselves as you speed up. It has two seats, each with its own instruments."
+                                   },
+                                   {
+                                       "title":  "Boeing 757",
+                                       "text":  "A third airliner, inside and out. Open the doors and walk through the cabin to the flight deck."
+                                   },
+                                   {
+                                       "title":  "Stronger wings",
+                                       "text":  "Wings still bend on every plane, but take far more before they break."
+                                   },
+                                   {
+                                       "title":  "Sharper fighters",
+                                       "text":  "Fighter jets turn about twice as hard. The F-15 and Su-27 look closer to the real aircraft and have new cockpits."
+                                   },
+                                   {
+                                       "title":  "Fixed",
+                                       "text":  "Parked jets no longer drop onto their bellies when you travel far away and come back."
+                                   },
+                                   {
+                                       "title":  "Multiplayer",
+                                       "text":  "Everyone in a game needs the same version, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.2",
                      "date":  "2026-12-22",
