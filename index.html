@@ -112,6 +112,11 @@ h2 { margin: 0 0 8px; font-size: clamp(1.6rem, 3.5vw, 2.2rem); line-height: 1.2;
 .card p { margin: 0; color: var(--soft); }
 .extra { margin: 22px 0 0; color: var(--muted); max-width: 900px; }
 
+.news-old { margin: 22px 0 0; }
+.news-old summary { cursor: pointer; color: var(--accent2); }
+.news-old h3 { margin: 18px 0 4px; font-size: 18px; }
+.news-old p { margin: 0 0 6px; color: var(--soft); }
+
 /* install */
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 @media (max-width: 860px) { .two { grid-template-columns: 1fr; } }
@@ -170,6 +175,7 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
       SHATTERFORGE
     </a>
     <nav aria-label="Sections">
+      <a href="#news">What's new</a>
       <a href="#screens">Screenshots</a>
       <a href="#features">Features</a>
       <a href="#install">Install</a>
@@ -182,21 +188,41 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <p class="kicker">Free · Windows and Mac · Version 1.0</p>
+      <p class="kicker">Free · Windows and Mac · Version 1.1</p>
       <h1>SHATTER<span>FORGE</span></h1>
       <p class="lead">A physics destruction sandbox. Cars, airliners and a whole city are built from real parts, and they come apart like the real thing. Drive, fly and crash, and let the physics decide what breaks.</p>
       <div class="dl" id="download">
-        <a class="btn primary" data-os="win" href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Windows.zip">
+        <a class="btn primary" data-os="win" href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Launcher.exe">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span><b>Download for Windows</b><small>32 MB · Windows 10 or 11, 64-bit</small></span>
+          <span><b>Download for Windows</b><small>Launcher, 355 KB · Windows 10 or 11, 64-bit</small></span>
         </a>
         <a class="btn" data-os="mac" href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Mac.zip">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
-          <span><b>Download for Mac</b><small>40 MB · macOS 12 or newer, Apple silicon or Intel</small></span>
+          <span><b>Download for Mac</b><small>41 MB · macOS 12 or newer, Apple silicon or Intel</small></span>
         </a>
       </div>
-      <p class="fine" id="dl-note">No installer: unzip and play. The first time you open it takes one extra step, see <a href="#install">Install</a>. <span style="white-space: nowrap">Updated 22 December 2026.</span></p>
+      <p class="fine" id="dl-note">On Windows, the launcher installs the game (32 MB) and tells you when there's an update. Opening it the first time takes one extra step, see <a href="#install">Install</a>. <span style="white-space: nowrap">Updated 22 December 2026.</span></p>
       <figure class="hero-shot"><img src="images/hero.jpg" width="950" height="350" alt="The Shatterforge wide-body airliner on the ground"></figure>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <h2>What's new</h2>
+      <p class="sub">Version 1.1: Fighters, multiplayer and cars that bend</p>
+      <div class="cards">
+        <article class="card"><h3>F-15 and Su-27</h3><p>Two new fighters modelled on the real aircraft, inside and out.</p></article>
+        <article class="card"><h3>Multiplayer</h3><p>Up to 8 players: one hosts, the others join. Press Tab, then Multiplayer.</p></article>
+        <article class="card"><h3>Walk through the airliners</h3><p>Open the doors, step inside and walk the cabin. Both airliners have new noses too.</p></article>
+        <article class="card"><h3>Cars that bend</h3><p>New car models with soft bodies: the whole car bends and twists, and stays bent.</p></article>
+        <article class="card"><h3>Better crashes</h3><p>Flying metal, thrown earth, burning fuel, standing smoke and a shaking camera.</p></article>
+        <article class="card"><h3>New scenarios</h3><p>A dogfight, a gear-up landing, a motorway pile-up, a level crossing, a bus jump, a demolition and more.</p></article>
+        <article class="card"><h3>True noclip</h3><p>Press N to fly freely, straight through anything.</p></article>
+      </div>
+      <details class="news-old"><summary>Earlier versions</summary>
+        <h3>1.0: First release</h3>
+        <p>Cars, airliners, weapons and a whole island built from real parts that break like the real thing.</p>
+      </details>
     </div>
   </section>
 
@@ -206,11 +232,12 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
       <p class="sub">Straight from the game. Click one to see it full size.</p>
       <div class="gallery">
         <a class="shot big" href="images/hard-landing.jpg"><img src="images/hard-landing.jpg" width="1080" height="580" loading="lazy" alt="A twin-engine airliner on the runway after a hard landing, its rear fuselage broken away, fire and debris around it"><span>A hard landing: the rear fuselage breaks off and fire breaks out</span></a>
-        <a class="shot" href="images/crash-wall.jpg"><img src="images/crash-wall.jpg" width="952" height="364" loading="lazy" style="object-position: 85% 50%" alt="A red car crumpled against a concrete wall"><span>Into a concrete wall: the front crumples and parts break away</span></a>
-        <a class="shot" href="images/crash-pole.jpg"><img src="images/crash-pole.jpg" width="891" height="429" loading="lazy" alt="A red car with a pole driven into its side"><span>Side impact on a pole</span></a>
+        <a class="shot" href="images/crash-wall.jpg"><img src="images/crash-wall.jpg" width="1600" height="900" loading="lazy" style="object-position: 85% 50%" alt="A red car crumpled against a concrete wall"><span>Into a concrete wall: the front crumples and parts break away</span></a>
+        <a class="shot" href="images/crash-pole.jpg"><img src="images/crash-pole.jpg" width="1600" height="900" loading="lazy" alt="A red car with a pole driven into its side"><span>Side impact on a pole</span></a>
         <a class="shot" href="images/twinjet.jpg"><img src="images/twinjet.jpg" width="1080" height="720" loading="lazy" alt="The twin-engine airliner on the runway"><span>The twin-engine airliner, 156 on board, on the 2 km runway</span></a>
         <a class="shot" href="images/city.jpg"><img src="images/city.jpg" width="1080" height="720" loading="lazy" alt="The city seen from above, a grid of streets and buildings by the sea"><span>The city: about 400 buildings, every one breakable part by part</span></a>
-        <a class="shot" href="images/cars.jpg"><img src="images/cars.jpg" width="1080" height="720" loading="lazy" alt="Four cars parked on the grass"><span>A few of the vehicles, parked and ready</span></a>
+        <a class="shot" href="images/cars.jpg"><img src="images/cars.jpg" width="1600" height="900" loading="lazy" alt="A yellow sports car"><span>The sports car, one of six new car models</span></a>
+          <a class="shot" href="images/su27.jpg"><img src="images/su27.jpg" width="1600" height="900" loading="lazy" alt="A Su-27 fighter in blue camouflage"><span>The new Su-27</span></a>
       </div>
     </div>
   </section>
@@ -233,8 +260,8 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
           <p>A 2 km runway, a harbour, villages, forests, mountains, a highway and a city of about 400 buildings, all of it breakable. Glass towers shatter, explosions dig craters and heavy wreckage ploughs furrows in the ground.</p>
         </article>
         <article class="card">
-          <h3>Twelve vehicles</h3>
-          <p>Sedan, hatchback, sports car, pickup, off-roader, van, cargo truck, city bus, tractor, battle tank, light aircraft, fighter jet, twin-engine fighter, speedboat and patrol ship, plus the two airliners. Each one has a real engine and gearbox, tyres, aerodynamics, buoyancy or armour.</p>
+          <h3>Seventeen vehicles</h3>
+          <p>Sedan, hatchback, sports car, pickup, off-roader, van, cargo truck, city bus, tractor, battle tank, light aircraft, fighter jet, twin-engine fighter, F-15, Su-27, speedboat and patrol ship, plus the two airliners. Each one has a real engine and gearbox, tyres, aerodynamics, buoyancy or armour.</p>
         </article>
         <article class="card">
           <h3>Weapons and explosives</h3>
@@ -252,21 +279,21 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
   <section id="install">
     <div class="wrap">
       <h2>Install</h2>
-      <p class="sub">There's no installer: download, unzip and play. The game isn't signed with a paid certificate, so Windows and macOS ask before opening it the first time.</p>
+      <p class="sub">On Windows a small launcher does the work; on a Mac you download the game itself. Neither is signed with a paid certificate, so Windows and macOS ask before opening them the first time.</p>
       <div class="two">
         <div class="os">
           <h3>Windows</h3>
-          <p class="req">Windows 10 or 11, 64-bit · 32 MB</p>
+          <p class="req">Windows 10 or 11, 64-bit · the launcher downloads 32 MB</p>
           <ol>
-            <li><a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Windows.zip">Download Shatterforge-Windows.zip</a>, right-click it and choose <b>Extract All</b>.</li>
-            <li>Open the <b>Shatterforge</b> folder and double-click <b>Shatterforge</b> (Shatterforge.exe).</li>
+            <li><a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Launcher.exe">Download Shatterforge-Launcher.exe</a> and open it.</li>
             <li>If Windows says <i>Windows protected your PC</i>, click <b>More info</b>, then <b>Run anyway</b>.</li>
+            <li>Click <b>Install</b>, then <b>Play</b>. When there's a new version, the button says <b>Update</b>.</li>
           </ol>
-          <p class="note">Keep all the files in the folder together: the game needs them.</p>
+          <p class="note">Rather not use the launcher? <a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Windows.zip">Download the zip</a> (32 MB), extract all of it and open Shatterforge.exe. That copy won't update itself.</p>
         </div>
         <div class="os">
           <h3>Mac</h3>
-          <p class="req">macOS 12 Monterey or newer, Apple silicon or Intel · 40 MB</p>
+          <p class="req">macOS 12 Monterey or newer, Apple silicon or Intel · 41 MB</p>
           <ol>
             <li><a href="https://github.com/damirlg666-lang/shatterforge/releases/latest/download/Shatterforge-Mac.zip">Download Shatterforge-Mac.zip</a> and double-click it to unzip.</li>
             <li>Drag <b>Shatterforge</b> into your <b>Applications</b> folder.</li>
@@ -275,7 +302,7 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
               It clears the <i>downloaded from the internet</i> flag and signs the app on your Mac. Without it, macOS won't open the game and may say it's damaged.</li>
             <li>Double-click <b>Shatterforge</b> in Applications.</li>
           </ol>
-          <p class="note">The Mac version is new and hasn't been tested on a real Mac yet. If it doesn't start, please <a href="https://github.com/damirlg666-lang/shatterforge/issues">report it</a>.</p>
+          <p class="note">There's no launcher for Mac: to update, download the new version and do these steps again. The Mac version is new and hasn't been tested on a real Mac yet. If it doesn't start, please <a href="https://github.com/damirlg666-lang/shatterforge/issues">report it</a>.</p>
         </div>
       </div>
     </div>
@@ -331,7 +358,7 @@ dialog.viewer::backdrop { background: rgba(5, 6, 8, .92); }
 
 <footer>
   <div class="wrap">
-    <span>Shatterforge 1.0, made with Unity. Every model, texture and sound in the game is generated by code.</span>
+    <span>Shatterforge 1.1, made with Unity. Every model, texture and sound in the game is generated by code.</span>
     <span><a href="https://github.com/damirlg666-lang/shatterforge/releases">All downloads</a> · <a href="https://github.com/damirlg666-lang/shatterforge/issues">Report a problem</a></span>
   </div>
 </footer>
