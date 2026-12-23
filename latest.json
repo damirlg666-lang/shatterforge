@@ -1,21 +1,21 @@
 {
     "format":  1,
-    "version":  "1.1",
+    "version":  "1.2",
     "date":  "2026-12-22",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Windows.zip",
-                    "size":  33944525,
-                    "sha256":  "c364b116e5f2dcc6c17861a01c8c7fe0bb9df44b726a7065ac93fa268d3986d1",
-                    "unpacked":  91383842
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Windows.zip",
+                    "size":  33944862,
+                    "sha256":  "db30a128adcc158b3a92ea5b686e9dd1d06e7bc837ab03f260290fecc0f8b374",
+                    "unpacked":  91384866
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Mac.zip",
-                "size":  42532538,
-                "sha256":  "ed4e9b91a36d241191a8fe5e091219276e31a0a8d3b462469bac65c198e7fb35",
-                "unpacked":  109071077
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Mac.zip",
+                "size":  42532877,
+                "sha256":  "a679901db8f065926d334a1065632eea80e2fdc2ff287fd1e7a0e7fe7bb8028a",
+                "unpacked":  109072101
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.1/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.2/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "0399c56969b1e2adb6c44ffd28eb78e7eed258c2d9c8da1a528ac2b2064f13d5",
                      "version":  "1.0.0.0"
@@ -53,6 +53,17 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.2",
+                     "date":  "2026-12-22",
+                     "title":  "Godmode",
+                     "items":  [
+                                   {
+                                       "title":  "Godmode",
+                                       "text":  "Press K, or use the button in the Tab menu, and nothing can hurt you. Everything else still breaks."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.1",
                      "date":  "2026-12-22",
