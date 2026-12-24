@@ -1,23 +1,23 @@
 {
     "format":  1,
-    "version":  "1.4",
+    "version":  "1.5",
     "date":  "2026-12-23",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.4/Shatterforge-Windows.zip",
-                    "size":  33999918,
-                    "sha256":  "2c1175c31e5fc7238ea51a292c9d6f5c022d96dad318e5654c2758ea6b9dcde9",
-                    "unpacked":  91519108
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Windows.zip",
+                    "size":  34093120,
+                    "sha256":  "296caaeb3442b28c664d88702b4096cd8bf326db0aa5d1f2ffaaf98b89e10836",
+                    "unpacked":  91760769
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.4/Shatterforge-Mac.zip",
-                "size":  42587931,
-                "sha256":  "6fd208c7756e19d4f1698fb6498d288796c3f08861ab3871314d9a1fe1c4c4db",
-                "unpacked":  109206343
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Mac.zip",
+                "size":  42699447,
+                "sha256":  "19b79095c570fe629694d81c6a3819f209529b2057d32a9005027769befba2a7",
+                "unpacked":  109490740
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.4/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Launcher.exe",
                      "size":  363520,
-                     "sha256":  "0399c56969b1e2adb6c44ffd28eb78e7eed258c2d9c8da1a528ac2b2064f13d5",
+                     "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
@@ -78,6 +78,53 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.5",
+                     "date":  "2026-12-23",
+                     "title":  "Realistic crashes, leaking fuel and easier joining",
+                     "items":  [
+                                   {
+                                       "title":  "Fuel that leaks and burns",
+                                       "text":  "A hole in a tank leaks fuel. It pools on the ground, trails behind a plane in flight, catches fire and can blow the tank up. Engines stop when their side runs dry. Cars leak too."
+                                   },
+                                   {
+                                       "title":  "New explosions",
+                                       "text":  "New fireballs, smoke, flying debris and sound."
+                                   },
+                                   {
+                                       "title":  "People get out",
+                                       "text":  "After a crash the doors open, the slides come out and the people who can still walk run for it. Who survives depends on the impact, the fire, the water and how fast everyone gets out."
+                                   },
+                                   {
+                                       "title":  "Planes have insides",
+                                       "text":  "Electronics, pumps, pipes, cables and cargo, in every plane. Press I to look inside, or watch them hang out of a broken fuselage."
+                                   },
+                                   {
+                                       "title":  "Seven new accidents",
+                                       "text":  "An overrun on a wet runway, a landing short into the sea, a stall on approach, both engines out over a wood, a late go-around, a wing strike and a microburst."
+                                   },
+                                   {
+                                       "title":  "One code is enough",
+                                       "text":  "Send your friend the invite code and they get in with it. The two games now find each other by themselves, so nobody has to send a second code back."
+                                   },
+                                   {
+                                       "title":  "Difficult routers",
+                                       "text":  "Joining now also works when one of the two routers is a difficult one, as on many mobile networks. That can take half a minute."
+                                   },
+                                   {
+                                       "title":  "Clear reasons",
+                                       "text":  "While joining, both players see what is going on, and what to do if it does not work."
+                                   },
+                                   {
+                                       "title":  "How they find each other",
+                                       "text":  "The games leave a few encrypted notes with their internet addresses on a public message service, ntfy.sh. The game itself runs directly between your computers."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 1.5, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.4",
                      "date":  "2026-12-23",
