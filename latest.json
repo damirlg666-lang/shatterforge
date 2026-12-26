@@ -1,26 +1,46 @@
 {
     "format":  1,
-    "version":  "1.5",
-    "date":  "2026-12-23",
+    "version":  "1.6",
+    "date":  "2026-12-25",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Windows.zip",
-                    "size":  34093120,
-                    "sha256":  "296caaeb3442b28c664d88702b4096cd8bf326db0aa5d1f2ffaaf98b89e10836",
-                    "unpacked":  91760769
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Windows.zip",
+                    "size":  34153266,
+                    "sha256":  "70c2867919ce69c7758ea3b240526f5bc6b5359280d4b2d755dccbaa16ea1ab3",
+                    "unpacked":  91901342
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Mac.zip",
-                "size":  42699447,
-                "sha256":  "19b79095c570fe629694d81c6a3819f209529b2057d32a9005027769befba2a7",
-                "unpacked":  109490740
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Mac.zip",
+                "size":  42762478,
+                "sha256":  "39490f81f282ea0f5ec147c6e07dc4d6132744a9323269a2cd0c43616f587296",
+                "unpacked":  109635265
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.5/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b52.jpg",
+                         "sha256":  "ff3210362023018dbc75bf8e21a1ee8a934ab865ac0c3bd8d4d4514a09c69907",
+                         "caption":  "The B-52 with its eight engines"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/nuke.jpg",
+                         "sha256":  "405cdc3ba825f886ef0e945fbabe836596d76b8fe5ca47834db8ac5a2c44a967",
+                         "caption":  "The B-52\u0027s nuclear bomb, seen from far away"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b1b.jpg",
+                         "sha256":  "b2b915f0c9a0bfa669e687265a024dbd5e359cf627d824fb7a00083145968547",
+                         "caption":  "The B-1B Lancer on full power"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b1b-bay.jpg",
+                         "sha256":  "364381288605ad2d1b942bec08acb38e3b5704eee2d0e5db3161a14dcddd81c3",
+                         "caption":  "250 kg bombs in the B-1B\u0027s bomb bay"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/menu.jpg",
                          "sha256":  "4fa01edc15f6a41fb094284ff593e5c94471e114ae2d05b8c49a65f8893523e0",
@@ -78,6 +98,37 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.6",
+                     "date":  "2026-12-25",
+                     "title":  "Two American bombers and a nuclear bomb",
+                     "items":  [
+                                   {
+                                       "title":  "B-1B Lancer",
+                                       "text":  "Four engines, wings that sweep back with speed, and ten 250 kg bombs in its bays."
+                                   },
+                                   {
+                                       "title":  "B-52",
+                                       "text":  "Eight engines and one nuclear bomb of 50 tonnes, heavier than any real one. Drop it from 9 km up, turn away and fly on: the shock wave comes after you."
+                                   },
+                                   {
+                                       "title":  "How to use them",
+                                       "text":  "Press Tab to start one in the air, or take one parked by the runway. The right mouse button opens the bomb bay and drops. In the B-52, B sets the falling bomb off early."
+                                   },
+                                   {
+                                       "title":  "After the explosion",
+                                       "text":  "Buildings fall into heaps of rubble under clouds of dust, and trees are blown flat."
+                                   },
+                                   {
+                                       "title":  "F-14",
+                                       "text":  "The skin where the wings meet the body no longer tears when they sweep back."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 1.6, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.5",
                      "date":  "2026-12-23",
