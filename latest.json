@@ -1,34 +1,79 @@
 {
     "format":  1,
-    "version":  "1.7",
-    "date":  "2026-12-26",
+    "version":  "1.8",
+    "date":  "2026-12-27",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Windows.zip",
-                    "size":  33947734,
-                    "sha256":  "1dd44f76336d89c229aeb4e526aadc61e1960e487a491a9c78832c0740adcf80",
-                    "unpacked":  91554458
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Windows.zip",
+                    "size":  39704301,
+                    "sha256":  "4f1f45e83805cc42c8f8a2513471332a712550e44b0ab773f847564e7c19b67c",
+                    "unpacked":  111343980
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Mac.zip",
-                "size":  42415048,
-                "sha256":  "9a3cec1f41fd4494f6ef2f5057a0241c35179f71521b11cf596efb2f2e6ce0e2",
-                "unpacked":  109024653
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Mac.zip",
+                "size":  48188586,
+                "sha256":  "5d70ad3ea252e8315fb58968d1ca7fc3786bb417820791072128ce49f5dfe77d",
+                "unpacked":  128844873
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
                      {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/a350.jpg",
+                         "sha256":  "9d45983f2e509c132ff73fa8f7b2829d1e6d0cb336d41d76d8244333e7a9d16d",
+                         "caption":  "The Airbus A350-900, one of ten new airliners"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/f22.jpg",
+                         "sha256":  "4ea0a91959d02e413cdcf34e99cee7cf80adca3bfd6128008bd37e1d705725f7",
+                         "caption":  "The F-22, one of ten new military planes"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-787.jpg",
+                         "sha256":  "74fd47af6b2dc5efc032b379f05cc3f63027034b7ccde355cc4810aafba5d7a3",
+                         "caption":  "The Boeing 787-9\u0027s flight deck: every switch can be clicked"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-f16.jpg",
+                         "sha256":  "f6397d0890207adb9b85437b973e456d05560dacefa7f84189325d8043430dd6",
+                         "caption":  "The F-16\u0027s cockpit"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder-plane.jpg",
+                         "sha256":  "da0ca605ad07e9ee975bdb6cbe6e0b6ac4cd1c572c743331c85d081d45a6fa62",
+                         "caption":  "The builder: change a real plane and fly it"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/a10.jpg",
+                         "sha256":  "cdd211ea6270040d4bc3eace78b93ffe0a547ba12db8f1035fff9cc2ab1f3f47",
+                         "caption":  "The A-10"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/c17.jpg",
+                         "sha256":  "cfdb014b38f7d0351ecdcc4ce608d64c45d19480a209912fcda32d7bca6b801d",
+                         "caption":  "The C-17 transport"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/village.jpg",
+                         "sha256":  "78af13d2119e21ed1b021b00992f41d17bcf14079f0d9cc5816c06a50792808f",
+                         "caption":  "New houses, with roofs that break off piece by piece"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/trees.jpg",
+                         "sha256":  "bea0414463599ed8a9a27a316b410a6569a4fbeba10b7bcf6c2630abc3e20f6e",
+                         "caption":  "New trees: oaks, birches, spruces and pines"
+                     },
+                     {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/car-street.jpg",
                          "sha256":  "9a07943eb8924d6efc4eda70df24f1e02137ea5065f5f11960e875622b4edcbc",
-                         "caption":  "New graphics: the street mirrored in the car\u0027s paint"
+                         "caption":  "The street mirrored in the car\u0027s paint"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/evening.jpg",
-                         "sha256":  "8264ec3ed775f506d7a190127e5c1d1fec33ede4dd98097309db875abf49aa6b",
+                         "sha256":  "45958ad34c2a24be8eb9c7b8bda8d88f46f406db16eaf03be0287a302c39e90c",
                          "caption":  "The city in the evening: you choose the time of day"
                      },
                      {
@@ -38,13 +83,13 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/wood.jpg",
-                         "sha256":  "9e737342bcd8995e1af958d02968692bc092b7715378a0137b851cf33c8d00b5",
+                         "sha256":  "06eb1a97bb463dba19c4153b51b1cc83024d938ebae225c9bcdc841b30226a4b",
                          "caption":  "Low sun through the trees"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder.jpg",
                          "sha256":  "b012828bfcee71b93abcde69ed64b076d22bdd5d33d4af7af1d5297013ba380b",
-                         "caption":  "The new builder: press G"
+                         "caption":  "Build a machine from parts: press G"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder-done.jpg",
@@ -123,11 +168,50 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/city.jpg",
-                         "sha256":  "c12c9d9820fa3001ab0f4234bdf6dd8bde53b91ba09eee2527e0cb8fb2d2e7f4",
+                         "sha256":  "9a79951bfba9ae6741d19631f61395752a1234c05e5efe9a63dac097ebb9f938",
                          "caption":  "The city, where every building breaks part by part"
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.8",
+                     "date":  "2026-12-27",
+                     "title":  "Twenty new planes, cockpits you can use, and a plane builder",
+                     "items":  [
+                                   {
+                                       "title":  "Ten new airliners",
+                                       "text":  "Boeing 737-800, 747-400, 777-300ER and 787-9, Airbus A320neo, A350-900 and A380, MD-11, CRJ-900 and ATR 72-600."
+                                   },
+                                   {
+                                       "title":  "Ten new military planes",
+                                       "text":  "F-16, F-18, F-22, F-35, A-10, MiG-29, Typhoon, MiG-21, and the C-130J and C-17 transports with a cargo hold you can walk through."
+                                   },
+                                   {
+                                       "title":  "A cockpit for every plane",
+                                       "text":  "Each plane has its own, laid out like the real one. Aim at a switch, knob or lever and click it, or scroll to turn it: engines, fuel, gear, flaps, autopilot, lights, weapons, canopy and ejection seat."
+                                   },
+                                   {
+                                       "title":  "Inside the cabins",
+                                       "text":  "Walk through in first person and use the seats, blinds, lights, overhead bins, doors and galleys."
+                                   },
+                                   {
+                                       "title":  "Build real planes",
+                                       "text":  "Press G and pick a real plane. Change its body, wings, engines, tail, weapons and paint, then fly it with its cabin, cockpit and systems inside."
+                                   },
+                                   {
+                                       "title":  "New trees",
+                                       "text":  "Oaks, birches, spruces and pines with real branches, bark and single leaves."
+                                   },
+                                   {
+                                       "title":  "New houses",
+                                       "text":  "Tiled roofs that break off piece by piece, dormers, chimneys, shutters, porches and windows set into the walls."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 1.8, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.7",
                      "date":  "2026-12-26",
