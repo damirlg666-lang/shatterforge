@@ -1,26 +1,61 @@
 {
     "format":  1,
-    "version":  "1.8",
+    "version":  "1.9",
     "date":  "2026-12-27",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Windows.zip",
-                    "size":  39704301,
-                    "sha256":  "4f1f45e83805cc42c8f8a2513471332a712550e44b0ab773f847564e7c19b67c",
-                    "unpacked":  111343980
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Windows.zip",
+                    "size":  64589753,
+                    "sha256":  "5aa763b1f31dbc8a6666130ef157c81f6c8e0a17a172f10389f4460d00e6bf78",
+                    "unpacked":  197713737
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Mac.zip",
-                "size":  48188586,
-                "sha256":  "5d70ad3ea252e8315fb58968d1ca7fc3786bb417820791072128ce49f5dfe77d",
-                "unpacked":  128844873
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Mac.zip",
+                "size":  73414112,
+                "sha256":  "b6f962416b467bb1d547d585ebab15a7163481344f3919988a298b665f888672",
+                "unpacked":  215985142
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.8/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/tabmenu.jpg",
+                         "sha256":  "866921d4d4f27f6ad1c843ac9edda25bed430a1daecb861582e2864aa1296350",
+                         "caption":  "The new Tab menu: 16 challenges with stars and records"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/players.jpg",
+                         "sha256":  "44b6ca57bb28313e386f1c51b9c029d9eeb4b228b14f7d8e334ec1f18eaa315f",
+                         "caption":  "What your friends look like now"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/guns.jpg",
+                         "sha256":  "5337bdaef2820ce617f5d3c706bea3be778949aa811f06ea29dec0626bf796e9",
+                         "caption":  "New models for every weapon"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/rings.jpg",
+                         "sha256":  "3e9cfc9b8e475cf4d6c5b7c159f11a4f1432eae9714979a9ef9ebbfdffc5bbd7",
+                         "caption":  "Mountain run: through the rings in the F-22"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/race.jpg",
+                         "sha256":  "87efdb37a7ff40bc2ed8691f73e7f6e9d0caba947ce3451ecf4406c2daeec3eb",
+                         "caption":  "City race"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/dogfight.jpg",
+                         "sha256":  "16d4242528bbef3c66af8474d3d04e177d671f8f9d7e535493c84b46266c3ece",
+                         "caption":  "Dogfight: three enemies, one after the other"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/plane-name.jpg",
+                         "sha256":  "ff7edee57270c2b6d4ae2dce14454edcdd6deb0a8a86a9d27c98374af3878c3b",
+                         "caption":  "Give the plane you build a name"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/a350.jpg",
                          "sha256":  "9d45983f2e509c132ff73fa8f7b2829d1e6d0cb336d41d76d8244333e7a9d16d",
@@ -173,6 +208,45 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.9",
+                     "date":  "2026-12-27",
+                     "title":  "Challenges, a new menu, and better guns and players",
+                     "items":  [
+                                   {
+                                       "title":  "Online planes fixed",
+                                       "text":  "A friend\u0027s plane could stay on the runway while they were already flying. Now everyone sees every plane where it really is."
+                                   },
+                                   {
+                                       "title":  "Planes touch each other",
+                                       "text":  "You can push, scrape and crash into your friends\u0027 planes on the runway. A new plane goes to a free place."
+                                   },
+                                   {
+                                       "title":  "16 challenges",
+                                       "text":  "Fly through rings, win a dogfight, land in a storm, race through the city, bring down a building. Win up to three stars in each and beat your own record."
+                                   },
+                                   {
+                                       "title":  "A new Tab menu",
+                                       "text":  "Everything has a picture, and there is a search, a page with what you used lately, and one for your own designs."
+                                   },
+                                   {
+                                       "title":  "New guns",
+                                       "text":  "Every weapon has a new, detailed model. You see your arms hold it, and you aim over its sights or through its scope."
+                                   },
+                                   {
+                                       "title":  "New players",
+                                       "text":  "Friends are detailed people now, each in their own uniform. They walk, run, jump and aim, and hold the weapon they really have."
+                                   },
+                                   {
+                                       "title":  "Name your planes",
+                                       "text":  "Give the plane you build a name. It is painted on its side and friends see it. Rename, change or delete your designs in the Tab menu."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 1.9, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.8",
                      "date":  "2026-12-27",
