@@ -1,26 +1,61 @@
 {
     "format":  1,
-    "version":  "1.6",
-    "date":  "2026-12-25",
+    "version":  "1.7",
+    "date":  "2026-12-26",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Windows.zip",
-                    "size":  34153266,
-                    "sha256":  "70c2867919ce69c7758ea3b240526f5bc6b5359280d4b2d755dccbaa16ea1ab3",
-                    "unpacked":  91901342
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Windows.zip",
+                    "size":  33947734,
+                    "sha256":  "1dd44f76336d89c229aeb4e526aadc61e1960e487a491a9c78832c0740adcf80",
+                    "unpacked":  91554458
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Mac.zip",
-                "size":  42762478,
-                "sha256":  "39490f81f282ea0f5ec147c6e07dc4d6132744a9323269a2cd0c43616f587296",
-                "unpacked":  109635265
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Mac.zip",
+                "size":  42415048,
+                "sha256":  "9a3cec1f41fd4494f6ef2f5057a0241c35179f71521b11cf596efb2f2e6ce0e2",
+                "unpacked":  109024653
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.6/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.7/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/car-street.jpg",
+                         "sha256":  "9a07943eb8924d6efc4eda70df24f1e02137ea5065f5f11960e875622b4edcbc",
+                         "caption":  "New graphics: the street mirrored in the car\u0027s paint"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/evening.jpg",
+                         "sha256":  "8264ec3ed775f506d7a190127e5c1d1fec33ede4dd98097309db875abf49aa6b",
+                         "caption":  "The city in the evening: you choose the time of day"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/beach.jpg",
+                         "sha256":  "461c94fc4821289ec1ee6c6283cc41dc4d568cc08e978412ae129cc33199a225",
+                         "caption":  "The beach, with the lighthouse mirrored in the water"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/wood.jpg",
+                         "sha256":  "9e737342bcd8995e1af958d02968692bc092b7715378a0137b851cf33c8d00b5",
+                         "caption":  "Low sun through the trees"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder.jpg",
+                         "sha256":  "b012828bfcee71b93abcde69ed64b076d22bdd5d33d4af7af1d5297013ba380b",
+                         "caption":  "The new builder: press G"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder-done.jpg",
+                         "sha256":  "2dc8db405e7ded6e68a149b77c0bbf498585b5c0997fbe86c4b0498a7281f34d",
+                         "caption":  "Done: leave it as a model, or make it real"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder-crash.jpg",
+                         "sha256":  "a1bdcae4d61916fe7acc00d9893ed761871b73c1f516a0f27e93fbc3ac46f7b1",
+                         "caption":  "Made real, a build breaks like everything else"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b52.jpg",
                          "sha256":  "ff3210362023018dbc75bf8e21a1ee8a934ab865ac0c3bd8d4d4514a09c69907",
@@ -43,12 +78,12 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/menu.jpg",
-                         "sha256":  "4fa01edc15f6a41fb094284ff593e5c94471e114ae2d05b8c49a65f8893523e0",
-                         "caption":  "The new main menu, with your jets on the runway behind it"
+                         "sha256":  "836ed4cbe4a6ab74aaac2eee06922dbf2432cf3fa184ced5fa28769978d67fb8",
+                         "caption":  "The main menu, with your jets on the runway behind it"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
-                         "sha256":  "93eb55b9e26474f4194fdedf65f38a6281c251224e83020c97e655d74d691199",
+                         "sha256":  "f612b15b7f9e8592e687bf914fec226eaa47d1d7c1d11c057caa508da199ca8b",
                          "caption":  "The F-14 with its wings swept back"
                      },
                      {
@@ -68,13 +103,8 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/su27.jpg",
-                         "sha256":  "b32b5ce8a76774f1cbfc1fead34a428d85fa241ddc040df7a0e5c2d562616ed1",
-                         "caption":  "The Su-27, now closer to the real one"
-                     },
-                     {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/sports-car.jpg",
-                         "sha256":  "4c5f02dce4eed77dcf0eac6de8eeeb7b5fcc42dabd17669c8decb33daf1f6823",
-                         "caption":  "The cars have new bodies"
+                         "sha256":  "e54a747caefdd41923f8e6e9bd05d1c9a2a8c681d327433db0625d78947ac0ba",
+                         "caption":  "The Su-27"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/car-bent.jpg",
@@ -93,11 +123,50 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/city.jpg",
-                         "sha256":  "9c59d39abd773fcde6781c79f00506a7134f25601a106444a0abbbe52865dca8",
+                         "sha256":  "c12c9d9820fa3001ab0f4234bdf6dd8bde53b91ba09eee2527e0cb8fb2d2e7f4",
                          "caption":  "The city, where every building breaks part by part"
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "1.7",
+                     "date":  "2026-12-26",
+                     "title":  "New graphics and a new builder",
+                     "items":  [
+                                   {
+                                       "title":  "New surfaces",
+                                       "text":  "Roads with markings, zebra crossings and cracks, and new grass, sand, rock, brick, plaster, concrete and roofs."
+                                   },
+                                   {
+                                       "title":  "Light and sky",
+                                       "text":  "Clouds that drift and throw shadows, sun rays between the trees, and shade you can see into."
+                                   },
+                                   {
+                                       "title":  "Reflections",
+                                       "text":  "Car paint mirrors the street, glass towers mirror the sky, and the sea mirrors the shore."
+                                   },
+                                   {
+                                       "title":  "Grass, wheat and trees",
+                                       "text":  "Real blades around you and trees with leaves that sway in the wind."
+                                   },
+                                   {
+                                       "title":  "New builder",
+                                       "text":  "Press G. Every part has a picture, and a check tells you whether your build drives, floats or flies."
+                                   },
+                                   {
+                                       "title":  "Done: you choose",
+                                       "text":  "Without physics your build just stands there. With physics it gets a frame, fuel tanks, a battery, wiring and more inside, and it can be destroyed like everything else."
+                                   },
+                                   {
+                                       "title":  "Settings",
+                                       "text":  "Choose the time of day, and Graphics from Low to Ultra. If the game runs slower for you now, turn Graphics down."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 1.7, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.6",
                      "date":  "2026-12-25",
