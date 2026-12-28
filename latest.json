@@ -1,26 +1,46 @@
 {
     "format":  1,
-    "version":  "2.0",
-    "date":  "2026-12-27",
+    "version":  "2.1",
+    "date":  "2026-12-28",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Windows.zip",
-                    "size":  66133235,
-                    "sha256":  "859813e4faa70fdb5c54e5e22730d49f6513c6c603ee8621bd1b14ac4d50b5cc",
-                    "unpacked":  204391554
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Windows.zip",
+                    "size":  106091373,
+                    "sha256":  "04074dba9c8218cf78b3a8d62f8841da9755c25781549b36d674dc33d54a2af3",
+                    "unpacked":  333617494
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Mac.zip",
-                "size":  74960001,
-                "sha256":  "bad7ed325970967d0f58d2f14490628afd02f9d987bf9ba0b3b422864e9c720e",
-                "unpacked":  222665823
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Mac.zip",
+                "size":  114918136,
+                "sha256":  "5b5c8a733084e389262aa7878f6f5c33224a53bca7ebf1c6e339ca4b0d0c7fe5",
+                "unpacked":  351891763
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/drawwing.jpg",
+                         "sha256":  "2028431285ca4b4bd594afbf0edb9d4ff4d0aa1639ec4aed8351bc821ef05a36",
+                         "caption":  "Draw your own wings, fins and bodies on any plane"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/su24.jpg",
+                         "sha256":  "3d0db64fcea3c9ac058a4bb46e8d08f421043779a8a859cda8128fbff260c847",
+                         "caption":  "The new Su-24 in Ukrainian colours"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/mig29.jpg",
+                         "sha256":  "02f840d96ec2552c4011b3145a4193838ad793a7cadb98b7d0f8994105112ccc",
+                         "caption":  "The MiG-29, rebuilt in Blender"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
+                         "sha256":  "cac8c83b8e6551c6a36b24cb332a94236329d4832c5286ba632bf0d34fb75425",
+                         "caption":  "The F-14, rebuilt in Blender"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/street.jpg",
                          "sha256":  "05be076249c948688e3d7a8c68103f0e2edfd142706adb0707155c73b317f7d6",
@@ -53,7 +73,7 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/arms.jpg",
-                         "sha256":  "b64509b7b6ea75cbb79a67fcbab022cbd4a5e1d053b6e0ce7fecd60041ac36bc",
+                         "sha256":  "9221a9cc559ff9c43f69c2efd9341d4cd8daec027ca775dcb50338cd61c1da25",
                          "caption":  "Choose the bombs and missiles your own jet carries"
                      },
                      {
@@ -113,7 +133,7 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/builder-plane.jpg",
-                         "sha256":  "da0ca605ad07e9ee975bdb6cbe6e0b6ac4cd1c572c743331c85d081d45a6fa62",
+                         "sha256":  "0717b9802bf429157a0cf1a417ac578838d12329eee750491e9e67d723cbaedb",
                          "caption":  "The builder: change a real plane and fly it"
                      },
                      {
@@ -198,7 +218,7 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
-                         "sha256":  "f612b15b7f9e8592e687bf914fec226eaa47d1d7c1d11c057caa508da199ca8b",
+                         "sha256":  "cac8c83b8e6551c6a36b24cb332a94236329d4832c5286ba632bf0d34fb75425",
                          "caption":  "The F-14 with its wings swept back"
                      },
                      {
@@ -243,6 +263,41 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.1",
+                     "date":  "2026-12-28",
+                     "title":  "Draw your own plane, and three jets from Blender",
+                     "items":  [
+                                   {
+                                       "title":  "Draw the parts",
+                                       "text":  "In the plane builder, press Draw the wing (or tail, fin, body). Pull the edges, draw with a pen, or draw a whole new shape. It works on every ready-made plane."
+                                   },
+                                   {
+                                       "title":  "A tab for each part",
+                                       "text":  "Nose, body, wings, tail, fin, engines, weapons and paint, with sliders for size, width and thickness."
+                                   },
+                                   {
+                                       "title":  "Parts from other planes",
+                                       "text":  "Put the wings, tail or fin of any plane on any other, or pick a shape such as delta, bat or shark."
+                                   },
+                                   {
+                                       "title":  "The shape counts",
+                                       "text":  "What you draw changes how the plane flies: its lift, weight and balance. Friends see it too."
+                                   },
+                                   {
+                                       "title":  "Su-24",
+                                       "text":  "A new bomber with swinging wings, two seats and its own cockpit, in Ukrainian colours."
+                                   },
+                                   {
+                                       "title":  "F-14 and MiG-29",
+                                       "text":  "New models made in Blender after the real aircraft. The MiG-29 now wears Ukrainian colours."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.1, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.0",
                      "date":  "2026-12-27",
