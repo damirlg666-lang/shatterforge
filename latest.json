@@ -1,30 +1,65 @@
 {
     "format":  1,
-    "version":  "1.9",
+    "version":  "2.0",
     "date":  "2026-12-27",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Windows.zip",
-                    "size":  64589753,
-                    "sha256":  "5aa763b1f31dbc8a6666130ef157c81f6c8e0a17a172f10389f4460d00e6bf78",
-                    "unpacked":  197713737
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Windows.zip",
+                    "size":  66133235,
+                    "sha256":  "859813e4faa70fdb5c54e5e22730d49f6513c6c603ee8621bd1b14ac4d50b5cc",
+                    "unpacked":  204391554
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Mac.zip",
-                "size":  73414112,
-                "sha256":  "b6f962416b467bb1d547d585ebab15a7163481344f3919988a298b665f888672",
-                "unpacked":  215985142
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Mac.zip",
+                "size":  74960001,
+                "sha256":  "bad7ed325970967d0f58d2f14490628afd02f9d987bf9ba0b3b422864e9c720e",
+                "unpacked":  222665823
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v1.9/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.0/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
                      {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/street.jpg",
+                         "sha256":  "05be076249c948688e3d7a8c68103f0e2edfd142706adb0707155c73b317f7d6",
+                         "caption":  "The city is alive: cars and people in the streets"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/b2.jpg",
+                         "sha256":  "f4d524a5fcc67c6b293087707d43ef83e288aede223e3aed9887049b642239a1",
+                         "caption":  "The B-2 Spirit stealth bomber"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/sr71.jpg",
+                         "sha256":  "4f9c39a1942872d584e2ec602fa8eb9c3487401e825c89bdc7f437a187dcf740",
+                         "caption":  "The SR-71 Blackbird: 3,529 km/h"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bigbomb.jpg",
+                         "sha256":  "9c9c5fd411e535ac48ffbfdc2e49fe83c16f3898a26f550992f73e8cd95c7d65",
+                         "caption":  "The 10,000 kg bomb, seen from 430 m away"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/javelin.jpg",
+                         "sha256":  "d42a5ce752a5ab880f45a137fa0c0e6da18ccd43411180110a4d0f8e3b24c4c8",
+                         "caption":  "The Javelin locks on to planes and cars"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/fatman.jpg",
+                         "sha256":  "86cc397b4cc7e5156ad5b9585304a70cbdf99b3324655782ef74ae97721c2380",
+                         "caption":  "Fat Man, from six kilometres away"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/arms.jpg",
+                         "sha256":  "b64509b7b6ea75cbb79a67fcbab022cbd4a5e1d053b6e0ce7fecd60041ac36bc",
+                         "caption":  "Choose the bombs and missiles your own jet carries"
+                     },
+                     {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/tabmenu.jpg",
                          "sha256":  "866921d4d4f27f6ad1c843ac9edda25bed430a1daecb861582e2864aa1296350",
-                         "caption":  "The new Tab menu: 16 challenges with stars and records"
+                         "caption":  "The Tab menu: 16 challenges with stars and records"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/players.jpg",
@@ -208,6 +243,45 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.0",
+                     "date":  "2026-12-27",
+                     "title":  "Big bombs, the Blackbird, and a city full of life",
+                     "items":  [
+                                   {
+                                       "title":  "Cars and people in the city",
+                                       "text":  "Cars drive through the streets and people walk on the pavements. They stop for each other, run from bangs, and every car is real once you hit it. Press E to take one. Settings: how many there are."
+                                   },
+                                   {
+                                       "title":  "SR-71 Blackbird",
+                                       "text":  "3,529 km/h at 24 km up. It has its own cockpit with two seats."
+                                   },
+                                   {
+                                       "title":  "B-2 Spirit",
+                                       "text":  "The stealth bomber: a flying wing with sixteen 1,000 kg bombs."
+                                   },
+                                   {
+                                       "title":  "New bombs in the Tab menu",
+                                       "text":  "A 10,000 kg bomb, Little Boy, Fat Man and a mini nuke, and two guided missiles."
+                                   },
+                                   {
+                                       "title":  "Better explosions",
+                                       "text":  "New fireballs, smoke, dust and flying dirt. Shock waves travel at the speed of sound, 1,234.8 km/h: first you see the flash, then the wave hits."
+                                   },
+                                   {
+                                       "title":  "Javelin",
+                                       "text":  "A new weapon (key =) that locks on to planes and cars. Hold it on the target until the box turns red, then fire."
+                                   },
+                                   {
+                                       "title":  "Choose your plane\u0027s weapons",
+                                       "text":  "In the plane builder, the Arms page hangs any bomb or missile of the Tab menu under your jet."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.0, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "1.9",
                      "date":  "2026-12-27",
