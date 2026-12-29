@@ -1,26 +1,46 @@
 {
     "format":  1,
-    "version":  "2.1",
+    "version":  "2.2",
     "date":  "2026-12-28",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Windows.zip",
-                    "size":  106091373,
-                    "sha256":  "04074dba9c8218cf78b3a8d62f8841da9755c25781549b36d674dc33d54a2af3",
-                    "unpacked":  333617494
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Windows.zip",
+                    "size":  106151359,
+                    "sha256":  "aa17bc8838d1d1d8f875d95a9f6d5b535168c330c185059ac9936d263b8c8551",
+                    "unpacked":  333760330
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Mac.zip",
-                "size":  114918136,
-                "sha256":  "5b5c8a733084e389262aa7878f6f5c33224a53bca7ebf1c6e339ca4b0d0c7fe5",
-                "unpacked":  351891763
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Mac.zip",
+                "size":  115020045,
+                "sha256":  "b0e3fc25338e2b9859f15a043e3ccb30a1d35eafe52aadbc46a5fe75f48925c1",
+                "unpacked":  352059879
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.1/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/sunset-wing.jpg",
+                         "sha256":  "06f011e38fcca78829fdf31b86c248b14f469ac6f9b2b9b32530c2007c0d0c71",
+                         "caption":  "An F-14 with a Su-24 and a MiG-29 as wingmen, at sunset"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/airfield.jpg",
+                         "sha256":  "551ff9e5c07f5a707848c0c8c1ca65f8f1587593df986e7797d4f627cc976919",
+                         "caption":  "The new airfield, with hangars, shelters, a tower and lights"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/fields.jpg",
+                         "sha256":  "24b3ed743695c9ebd265483ca9985c8b1b1f3d4b2d604b3ec5c174b6e2d9f7bf",
+                         "caption":  "Fields, hedges and woods where there was plain grass"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/wingmen.jpg",
+                         "sha256":  "d103e0f94ac61b64d1664689aed1e41f0f739fadbeb577c0fd19b05e5c820992",
+                         "caption":  "Both wingmen, from the camera on the nose (F4)"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/drawwing.jpg",
                          "sha256":  "2028431285ca4b4bd594afbf0edb9d4ff4d0aa1639ec4aed8351bc821ef05a36",
@@ -263,6 +283,49 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.2",
+                     "date":  "2026-12-28",
+                     "title":  "A new world to fly in",
+                     "items":  [
+                                   {
+                                       "title":  "A real airfield",
+                                       "text":  "Hangars, aircraft shelters, a control tower, fuel tanks, a radar, a taxiway, fuel trucks, tugs and boarding stairs. All of it can be destroyed."
+                                   },
+                                   {
+                                       "title":  "Lights",
+                                       "text":  "The runway, taxiways and streets light up as it gets dark, with red and white lamps that show if you come in too low or too high."
+                                   },
+                                   {
+                                       "title":  "Living land",
+                                       "text":  "Wheat, soil, green fields and pasture with hedges, fences, woods and avenues, where there was plain grass."
+                                   },
+                                   {
+                                       "title":  "New sky and light",
+                                       "text":  "A golden low sun, a deep blue sky above, high thin clouds, warm haze and glitter on the sea. The game starts in the evening once; change the time and the clouds in Settings."
+                                   },
+                                   {
+                                       "title":  "Wingmen",
+                                       "text":  "Press F7 and choose who flies with you: a plane like yours, a Su-24, a MiG-29, or both with one on each side. They turn with you, fire and bomb after you, and wait overhead while you land. Only when you play alone."
+                                   },
+                                   {
+                                       "title":  "New cameras",
+                                       "text":  "F2 outside, F3 fly-by, F4 fixed to the plane in four places, F6 follows your missile. Press F2 or F3 again to see your wingmen."
+                                   },
+                                   {
+                                       "title":  "F-14 and MiG-29 fixed",
+                                       "text":  "They no longer keep pulling up after take-off, flip over and stall. All jets now lower the nose in time when they get too slow."
+                                   },
+                                   {
+                                       "title":  "Fixes",
+                                       "text":  "Planes roll straight on the runway, the B-2 lifts off in time, missiles no longer get lost on long flights, and the Javelin hits cars and tanks from above instead of landing just behind them."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.2, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.1",
                      "date":  "2026-12-28",
