@@ -1,26 +1,36 @@
 {
     "format":  1,
-    "version":  "2.2",
-    "date":  "2026-12-28",
+    "version":  "2.3",
+    "date":  "2026-12-29",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Windows.zip",
-                    "size":  106151359,
-                    "sha256":  "aa17bc8838d1d1d8f875d95a9f6d5b535168c330c185059ac9936d263b8c8551",
-                    "unpacked":  333760330
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Windows.zip",
+                    "size":  106263445,
+                    "sha256":  "0fff57468505bf75af5fbcefa1966094552bc64052f29c25ff6f46e6c3fad03c",
+                    "unpacked":  333990819
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Mac.zip",
-                "size":  115020045,
-                "sha256":  "b0e3fc25338e2b9859f15a043e3ccb30a1d35eafe52aadbc46a5fe75f48925c1",
-                "unpacked":  352059879
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Mac.zip",
+                "size":  115180577,
+                "sha256":  "a13278b8665cfd52a2f73e19531543cd9441a2fcc9c35165ea72681bbfe9d650",
+                "unpacked":  352417312
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.2/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/river.jpg",
+                         "sha256":  "608b7ac7be02a65fbee20319a85f862bdaced5c686a9706de53e4a731c619b4b",
+                         "caption":  "Over a river in the evening sun"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/plains.jpg",
+                         "sha256":  "fe8a954cc679e5c3d4e672fdb7cad6a76cc0731ba22ce95d337828d59250e477",
+                         "caption":  "Woods, fields and rivers to the horizon"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/sunset-wing.jpg",
                          "sha256":  "06f011e38fcca78829fdf31b86c248b14f469ac6f9b2b9b32530c2007c0d0c71",
@@ -34,7 +44,7 @@
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/fields.jpg",
                          "sha256":  "24b3ed743695c9ebd265483ca9985c8b1b1f3d4b2d604b3ec5c174b6e2d9f7bf",
-                         "caption":  "Fields, hedges and woods where there was plain grass"
+                         "caption":  "Fields, hedges and woods round the island\u0027s villages"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/wingmen.jpg",
@@ -283,6 +293,41 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.3",
+                     "date":  "2026-12-29",
+                     "title":  "Smoother, wider, louder",
+                     "items":  [
+                                   {
+                                       "title":  "Much smoother",
+                                       "text":  "The city, the airfield and the view from high up run up to almost twice as fast, and low, fast flight stutters less. Buildings, planes, cars and trees are drawn in a cleverer way and look the same."
+                                   },
+                                   {
+                                       "title":  "New land",
+                                       "text":  "Winding rivers, real woods, fields that follow the land in curves instead of squares, calmer colours and a soft haze that melts into a golden evening horizon. Woods and fields can be seen much further."
+                                   },
+                                   {
+                                       "title":  "All sounds new",
+                                       "text":  "43 new sounds: jets, afterburners, propellers, car and truck engines, guns, missiles, explosions, crashing metal, falling walls, breaking trees, screaming tyres."
+                                   },
+                                   {
+                                       "title":  "Planes sound like planes",
+                                       "text":  "A jet sings as it comes and roars as it goes, and its pitch drops as it passes you. One faster than sound arrives without a sound, then comes the double bang."
+                                   },
+                                   {
+                                       "title":  "Where you are counts",
+                                       "text":  "A closed cockpit dulls the outside and hums, the air rushes louder the faster you fly, and far explosions rumble late. Outside there is wind, birds by day, crickets by night and waves on the shore."
+                                   },
+                                   {
+                                       "title":  "Better wingmen",
+                                       "text":  "Wingmen now watch your wings and roll with you, so they keep their distance when you turn towards them instead of bumping into you."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.3, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.2",
                      "date":  "2026-12-28",
