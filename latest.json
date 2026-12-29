@@ -1,26 +1,41 @@
 {
     "format":  1,
-    "version":  "2.3",
+    "version":  "2.4",
     "date":  "2026-12-29",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Windows.zip",
-                    "size":  106263445,
-                    "sha256":  "0fff57468505bf75af5fbcefa1966094552bc64052f29c25ff6f46e6c3fad03c",
-                    "unpacked":  333990819
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Windows.zip",
+                    "size":  111769596,
+                    "sha256":  "e3609c9b65fc7cc6cdac883f3056dc7616d3c171ca3a427773fbef0ecfbe4d71",
+                    "unpacked":  339789427
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Mac.zip",
-                "size":  115180577,
-                "sha256":  "a13278b8665cfd52a2f73e19531543cd9441a2fcc9c35165ea72681bbfe9d650",
-                "unpacked":  352417312
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Mac.zip",
+                "size":  120716354,
+                "sha256":  "34605bee0212cf50560e27571496c9fa55b1e3ff7eafa269325600bba8735963",
+                "unpacked":  358272368
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.3/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-mig29.jpg",
+                         "sha256":  "5d40010699b26aef84f106114cd0c30df1f672c5c21040c0c13e2f5c5e7858b3",
+                         "caption":  "The MiG-29\u0027s new cockpit, laid out like the real one"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-su24.jpg",
+                         "sha256":  "aa134f0fb76753539c32b3620c24d88e2646f4e27f2aa32839896a832fdc8681",
+                         "caption":  "The Su-24\u0027s new cockpit, with its radar and television tubes"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-worn.jpg",
+                         "sha256":  "969591b628b2fa53d53721a23337d49b6af2c711b3231e806af1baef7973663e",
+                         "caption":  "Chipped paint, scratches and dust, up close"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/river.jpg",
                          "sha256":  "608b7ac7be02a65fbee20319a85f862bdaced5c686a9706de53e4a731c619b4b",
@@ -293,6 +308,33 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.4",
+                     "date":  "2026-12-29",
+                     "title":  "Cockpits with a past",
+                     "items":  [
+                                   {
+                                       "title":  "The MiG-29\u0027s cockpit, new",
+                                       "text":  "Built again from nothing after photos of the real one: every dial, lamp and black panel in its place, the threat receiver, the display tube, the sight, the K-36 ejection seat, all with Cyrillic lettering."
+                                   },
+                                   {
+                                       "title":  "The Su-24\u0027s cockpit, new",
+                                       "text":  "The pilot\u0027s hooded sight and dials on the left, the upright engine gauges in the middle, the navigator\u0027s television and orange radar tube on the right, and two seats with their own sticks."
+                                   },
+                                   {
+                                       "title":  "Used, not shiny",
+                                       "text":  "Paint is chipped down to the primer and the metal where hands and boots go. There are scratches, dust, worn leather, dirty glass, bolts, hoses and wires."
+                                   },
+                                   {
+                                       "title":  "Yours to click",
+                                       "text":  "168 controls in the MiG-29 and 259 in the Su-24. The ones for the engines, wheels, flaps, brakes, autopilot, lights, weapons, canopy and ejection seat work, and the main dials, drums and lamps show what the plane is really doing."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.4, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.3",
                      "date":  "2026-12-29",
