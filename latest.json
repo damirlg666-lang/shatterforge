@@ -1,26 +1,36 @@
 {
     "format":  1,
-    "version":  "2.6",
+    "version":  "2.7",
     "date":  "2027-01-01",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Windows.zip",
-                    "size":  314076748,
-                    "sha256":  "06ff7b4173f5358fe4606e8e32d293db2ca8ba66d045d24afc5174aa68e14e1b",
-                    "unpacked":  1068044462
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Windows.zip",
+                    "size":  314177500,
+                    "sha256":  "c2953de3b47b77ae14de800b212f8bbb8e9102673d3e2f1a670b2d05220a72b2",
+                    "unpacked":  1070258666
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Mac.zip",
-                "size":  323145656,
-                "sha256":  "d7eb72d02e9817369ddffb7cc6e24fbd308d0b01941629ad5534435ece129819",
-                "unpacked":  1086712539
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Mac.zip",
+                "size":  323248512,
+                "sha256":  "88b482535be6400172e6adff9e4512b212e7adabac73b867f08ea676bfbcdae5",
+                "unpacked":  1088918319
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/flares.jpg",
+                         "sha256":  "c53e5703805094060d2ace807ed451ab04ad8584d1de9397a491fe0086f3d5fd",
+                         "caption":  "Flares against heat seeking missiles (N)"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bend-737.jpg",
+                         "sha256":  "20cd84f33093207e4ee550e3065479e31d9a635964819946daa91f20d8b859f6",
+                         "caption":  "Metal bends in smooth curves now"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/break-737.jpg",
                          "sha256":  "73343e5cf6c351ad5626f991343eb828eadec1e27063e0a1bf0366b3440b1133",
@@ -333,6 +343,45 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.7",
+                     "date":  "2027-01-01",
+                     "title":  "Flares, smooth metal and much less lag",
+                     "items":  [
+                                   {
+                                       "title":  "Cockpit buttons work in flight",
+                                       "text":  "Switches, knobs, keys and levers can be clicked at any speed again. Before, at high speed the click landed metres away from what you aimed at."
+                                   },
+                                   {
+                                       "title":  "Flares",
+                                       "text":  "Press N in a military plane to throw out burning flares. Heat seeking missiles often go after them instead of you. Other pilots use them too, your friends see them, and a warning tells you when a missile is coming."
+                                   },
+                                   {
+                                       "title":  "Scroll to zoom",
+                                       "text":  "The mouse wheel zooms in and out in every view, also in the cockpit, and no longer turns knobs."
+                                   },
+                                   {
+                                       "title":  "Smooth bending",
+                                       "text":  "Metal bends like a soft body, in long smooth curves instead of a rough surface, and the parts that are not hit stay smooth."
+                                   },
+                                   {
+                                       "title":  "The inside bends too",
+                                       "text":  "Cabins, frames, pipes and engines bend with the skin around them, and at a tear they break into small pieces."
+                                   },
+                                   {
+                                       "title":  "Less lag",
+                                       "text":  "The long stop in the first crash is gone, planes appear several times faster, and breaking planes no longer hold the game up."
+                                   },
+                                   {
+                                       "title":  "Smoke in the air",
+                                       "text":  "Smoke and fire high above the land are no longer washed out."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.7, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.6",
                      "date":  "2027-01-01",
