@@ -1,26 +1,41 @@
 {
     "format":  1,
-    "version":  "2.5",
-    "date":  "2026-12-31",
+    "version":  "2.6",
+    "date":  "2027-01-01",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Windows.zip",
-                    "size":  297032384,
-                    "sha256":  "2da2edb22a54459470e0beca7f8685c7201b7040b7dd73c56d207fcdd0c1c117",
-                    "unpacked":  1023207230
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Windows.zip",
+                    "size":  314076748,
+                    "sha256":  "06ff7b4173f5358fe4606e8e32d293db2ca8ba66d045d24afc5174aa68e14e1b",
+                    "unpacked":  1068044462
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Mac.zip",
-                "size":  306046809,
-                "sha256":  "c4251efe75a6895bc5c7f1a5749d55096fee33492dd06768c617c61ccb56f2c0",
-                "unpacked":  1041834795
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Mac.zip",
+                "size":  323145656,
+                "sha256":  "d7eb72d02e9817369ddffb7cc6e24fbd308d0b01941629ad5534435ece129819",
+                "unpacked":  1086712539
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.6/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/break-737.jpg",
+                         "sha256":  "73343e5cf6c351ad5626f991343eb828eadec1e27063e0a1bf0366b3440b1133",
+                         "caption":  "Slammed down too hard: the airliner breaks its back"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/fireball-747.jpg",
+                         "sha256":  "4e58604794621b2f40846e83117bd426e98af1389467a6ea0f55d17bc5e0b35a",
+                         "caption":  "Burning fuel: the new fire and smoke"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/firetrail.jpg",
+                         "sha256":  "20e537efc2701d7b41de846d41c077f7f214fe192af79696b7263cdce2e78678",
+                         "caption":  "Spilled fuel burns behind a sliding wreck"
+                     },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/metal.jpg",
                          "sha256":  "47b9cefe7b5f1b73f16af5e9fc04798c57e8ce5bdf0c571dfef1b85f47182845",
@@ -30,11 +45,6 @@
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/bent-f16.jpg",
                          "sha256":  "9cf821f6704fb8989aafec0c3d339a6921a82081d3764944ebd0fdc4efbb880e",
                          "caption":  "After a crash: the metal folds and stays on the plane"
-                     },
-                     {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bent-737.jpg",
-                         "sha256":  "e047587f912e2c4b1006c284bb1263c6dea985ca296ef50bc27d54cbf1cfc9c2",
-                         "caption":  "After a crash: the airliner\u0027s body wrinkles and holds together"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-f15.jpg",
@@ -323,6 +333,37 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.6",
+                     "date":  "2027-01-01",
+                     "title":  "Real crashes",
+                     "items":  [
+                                   {
+                                       "title":  "Planes break like planes",
+                                       "text":  "Slam an airliner down and it breaks its back: one or two clean places give way and the body parts into long, stiff pieces that slide on, instead of folding up like rubber. A firm landing leaves it whole."
+                                   },
+                                   {
+                                       "title":  "Torn metal",
+                                       "text":  "Where a plane tears you see ragged skin, flaked and sooted paint, bent ribs, and what is inside: seats, lockers and cargo in the airliners, pipes and cables in the fighters."
+                                   },
+                                   {
+                                       "title":  "New fire and smoke",
+                                       "text":  "Flames, fireballs and black smoke are made from real fluid simulations. Fire lies back in the wind of a sliding wreck, and spilled fuel burns as a wall of flame behind it."
+                                   },
+                                   {
+                                       "title":  "Dust and debris",
+                                       "text":  "A sliding wreck rolls up a big cloud of dust, and bits of sheet metal, paint and insulation fly from every tear."
+                                   },
+                                   {
+                                       "title":  "Burnt paint",
+                                       "text":  "Skin that burns now chars in patches and shows bare metal."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.6, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.5",
                      "date":  "2026-12-31",
