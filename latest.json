@@ -1,21 +1,21 @@
 {
     "format":  1,
-    "version":  "2.7",
+    "version":  "2.8",
     "date":  "2027-01-01",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Windows.zip",
-                    "size":  314177500,
-                    "sha256":  "c2953de3b47b77ae14de800b212f8bbb8e9102673d3e2f1a670b2d05220a72b2",
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Windows.zip",
+                    "size":  314177548,
+                    "sha256":  "d6dac1b54e98d9d60c4654b3656a372485db317fa227537aed3b14e1222aac38",
                     "unpacked":  1070258666
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Mac.zip",
-                "size":  323248512,
-                "sha256":  "88b482535be6400172e6adff9e4512b212e7adabac73b867f08ea676bfbcdae5",
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Mac.zip",
+                "size":  323248554,
+                "sha256":  "7934cddbf1bfc7d763cdbf4996121f878a0327b04c0d685eec2c3c02acc4a1aa",
                 "unpacked":  1088918319
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.7/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
@@ -27,9 +27,9 @@
                          "caption":  "Flares against heat seeking missiles (N)"
                      },
                      {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bend-737.jpg",
-                         "sha256":  "20cd84f33093207e4ee550e3065479e31d9a635964819946daa91f20d8b859f6",
-                         "caption":  "Metal bends in smooth curves now"
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/plates-737.jpg",
+                         "sha256":  "0c8c072c998cc0f4327547a486671bde18e22f996c6cbe72122119831d3c0a13",
+                         "caption":  "Plates fly off the skin and show the frame underneath"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/break-737.jpg",
@@ -50,11 +50,6 @@
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/metal.jpg",
                          "sha256":  "47b9cefe7b5f1b73f16af5e9fc04798c57e8ce5bdf0c571dfef1b85f47182845",
                          "caption":  "Riveted metal skin: the A-10 up close"
-                     },
-                     {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bent-f16.jpg",
-                         "sha256":  "9cf821f6704fb8989aafec0c3d339a6921a82081d3764944ebd0fdc4efbb880e",
-                         "caption":  "After a crash: the metal folds and stays on the plane"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-f15.jpg",
@@ -343,6 +338,25 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.8",
+                     "date":  "2027-01-01",
+                     "title":  "The old crashes are back",
+                     "items":  [
+                                   {
+                                       "title":  "Planes break again",
+                                       "text":  "Planes no longer bend like rubber. They stay stiff and break at their joints, as they did up to version 2.4: wings, engines, nose and tail tear off, and plates fly off the skin and show the frame underneath."
+                                   },
+                                   {
+                                       "title":  "What stays",
+                                       "text":  "The new fire, smoke and dust, the metal skins, the cockpits, the flares and the speed of 2.7 are all still there. Cars still bend."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.8, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.7",
                      "date":  "2027-01-01",
