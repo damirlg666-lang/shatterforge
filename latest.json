@@ -1,35 +1,60 @@
 {
     "format":  1,
-    "version":  "2.4",
-    "date":  "2026-12-29",
+    "version":  "2.5",
+    "date":  "2026-12-31",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Windows.zip",
-                    "size":  111769596,
-                    "sha256":  "e3609c9b65fc7cc6cdac883f3056dc7616d3c171ca3a427773fbef0ecfbe4d71",
-                    "unpacked":  339789427
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Windows.zip",
+                    "size":  297032384,
+                    "sha256":  "2da2edb22a54459470e0beca7f8685c7201b7040b7dd73c56d207fcdd0c1c117",
+                    "unpacked":  1023207230
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Mac.zip",
-                "size":  120716354,
-                "sha256":  "34605bee0212cf50560e27571496c9fa55b1e3ff7eafa269325600bba8735963",
-                "unpacked":  358272368
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Mac.zip",
+                "size":  306046809,
+                "sha256":  "c4251efe75a6895bc5c7f1a5749d55096fee33492dd06768c617c61ccb56f2c0",
+                "unpacked":  1041834795
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.4/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.5/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
                  },
     "pictures":  [
                      {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/metal.jpg",
+                         "sha256":  "47b9cefe7b5f1b73f16af5e9fc04798c57e8ce5bdf0c571dfef1b85f47182845",
+                         "caption":  "Riveted metal skin: the A-10 up close"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bent-f16.jpg",
+                         "sha256":  "9cf821f6704fb8989aafec0c3d339a6921a82081d3764944ebd0fdc4efbb880e",
+                         "caption":  "After a crash: the metal folds and stays on the plane"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/bent-737.jpg",
+                         "sha256":  "e047587f912e2c4b1006c284bb1263c6dea985ca296ef50bc27d54cbf1cfc9c2",
+                         "caption":  "After a crash: the airliner\u0027s body wrinkles and holds together"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-f15.jpg",
+                         "sha256":  "31be03c4a0e965063e14fb5f0b021f266fda674098011eb8e53747d10f5b5198",
+                         "caption":  "The F-15\u0027s cockpit, in the right size and well used"
+                     },
+                     {
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-b1b.jpg",
+                         "sha256":  "9bc31644413c33df467982d8115d288a3f754429009e3c74267cc02ed189b320",
+                         "caption":  "The B-1B\u0027s cockpit"
+                     },
+                     {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-mig29.jpg",
-                         "sha256":  "5d40010699b26aef84f106114cd0c30df1f672c5c21040c0c13e2f5c5e7858b3",
-                         "caption":  "The MiG-29\u0027s new cockpit, laid out like the real one"
+                         "sha256":  "8165a3d2ce3f20529816de75840ff642776205bf28c5ed7c2b615a56e30957ef",
+                         "caption":  "The MiG-29\u0027s cockpit, laid out like the real one"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-su24.jpg",
-                         "sha256":  "aa134f0fb76753539c32b3620c24d88e2646f4e27f2aa32839896a832fdc8681",
-                         "caption":  "The Su-24\u0027s new cockpit, with its radar and television tubes"
+                         "sha256":  "7b64957a150c94f310a4242ee418bfa34671feb7b4e9095a57533382fa1cc2ce",
+                         "caption":  "The Su-24\u0027s cockpit, with its radar and television tubes"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-worn.jpg",
@@ -73,17 +98,17 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/su24.jpg",
-                         "sha256":  "3d0db64fcea3c9ac058a4bb46e8d08f421043779a8a859cda8128fbff260c847",
-                         "caption":  "The new Su-24 in Ukrainian colours"
+                         "sha256":  "9a25949a9132c4b5a98cb602a94f624263cafec74c40dc4c88e4d8e0e5774d50",
+                         "caption":  "The Su-24 in Ukrainian colours"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/mig29.jpg",
-                         "sha256":  "02f840d96ec2552c4011b3145a4193838ad793a7cadb98b7d0f8994105112ccc",
+                         "sha256":  "f05a06042e0927f74ad919652255e9d3d67c92c7d8506ff363e64cae75180765",
                          "caption":  "The MiG-29, rebuilt in Blender"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
-                         "sha256":  "cac8c83b8e6551c6a36b24cb332a94236329d4832c5286ba632bf0d34fb75425",
+                         "sha256":  "9deaf5e27a13a6476841a802e9365b16dad66a1660d7c69d78615de9373a9305",
                          "caption":  "The F-14, rebuilt in Blender"
                      },
                      {
@@ -93,12 +118,12 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b2.jpg",
-                         "sha256":  "f4d524a5fcc67c6b293087707d43ef83e288aede223e3aed9887049b642239a1",
+                         "sha256":  "20aa689fecbbdb6047428e3cea05b310e1c2bae1ba77a9e8555718ead855d0fd",
                          "caption":  "The B-2 Spirit stealth bomber"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/sr71.jpg",
-                         "sha256":  "4f9c39a1942872d584e2ec602fa8eb9c3487401e825c89bdc7f437a187dcf740",
+                         "sha256":  "3c75415ea12af42bed307f74085e622203679d55943a3f27bcb732dea0302eb3",
                          "caption":  "The SR-71 Blackbird: 3,529 km/h"
                      },
                      {
@@ -158,22 +183,22 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/a350.jpg",
-                         "sha256":  "9d45983f2e509c132ff73fa8f7b2829d1e6d0cb336d41d76d8244333e7a9d16d",
+                         "sha256":  "0ccae53acd50daeaa9b35176c640ed2ac767697a5121b102ca99d5ab30e39d76",
                          "caption":  "The Airbus A350-900, one of ten new airliners"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/f22.jpg",
-                         "sha256":  "4ea0a91959d02e413cdcf34e99cee7cf80adca3bfd6128008bd37e1d705725f7",
+                         "sha256":  "47058e823f72c5f819ac270a09146f54e7d9a8b282409e147d48d9f2c5b9a1bf",
                          "caption":  "The F-22, one of ten new military planes"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-787.jpg",
-                         "sha256":  "74fd47af6b2dc5efc032b379f05cc3f63027034b7ccde355cc4810aafba5d7a3",
+                         "sha256":  "cb5933f7cfa41d0ec4e45774597b97edb1f90b9b61dc9d555595aba6041ac757",
                          "caption":  "The Boeing 787-9\u0027s flight deck: every switch can be clicked"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/cockpit-f16.jpg",
-                         "sha256":  "f6397d0890207adb9b85437b973e456d05560dacefa7f84189325d8043430dd6",
+                         "sha256":  "763e76c1e76866b563f34915f922ac3102576288cfe7a726996abfb694340fa9",
                          "caption":  "The F-16\u0027s cockpit"
                      },
                      {
@@ -183,12 +208,12 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/a10.jpg",
-                         "sha256":  "cdd211ea6270040d4bc3eace78b93ffe0a547ba12db8f1035fff9cc2ab1f3f47",
+                         "sha256":  "8ccea9bbbd7fd82788ff80ee95131a90d0784b431bc0adbcf9103146999626f5",
                          "caption":  "The A-10"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/c17.jpg",
-                         "sha256":  "cfdb014b38f7d0351ecdcc4ce608d64c45d19480a209912fcda32d7bca6b801d",
+                         "sha256":  "fcbb4330693592734e2fa6c70d1d223204f551d72f7ed420f08048423f700f8d",
                          "caption":  "The C-17 transport"
                      },
                      {
@@ -238,7 +263,7 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b52.jpg",
-                         "sha256":  "ff3210362023018dbc75bf8e21a1ee8a934ab865ac0c3bd8d4d4514a09c69907",
+                         "sha256":  "c4a8862ffc5942e055cfbec316056c5b4016eb26eed9c1d978aa5355973a1220",
                          "caption":  "The B-52 with its eight engines"
                      },
                      {
@@ -248,8 +273,8 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b1b.jpg",
-                         "sha256":  "b2b915f0c9a0bfa669e687265a024dbd5e359cf627d824fb7a00083145968547",
-                         "caption":  "The B-1B Lancer on full power"
+                         "sha256":  "b87eca66f769faea2b0aac69c61cc578c89367c3bba313538a7fcd38af84395c",
+                         "caption":  "The B-1B Lancer"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b1b-bay.jpg",
@@ -262,28 +287,23 @@
                          "caption":  "The main menu, with your jets on the runway behind it"
                      },
                      {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/f14.jpg",
-                         "sha256":  "cac8c83b8e6551c6a36b24cb332a94236329d4832c5286ba632bf0d34fb75425",
-                         "caption":  "The F-14 with its wings swept back"
-                     },
-                     {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/su25.jpg",
-                         "sha256":  "9614c56ee7ad5b9e1022a0ba3c7a6d0dd919d99082de4f716f76e7770cc0adae",
+                         "sha256":  "c92a3d688cbc6efe0c0cf35cf8a078f62ec772955a92d5c379b8b5f01c5ca19e",
                          "caption":  "The Su-25 with its rocket pods and bombs"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b757.jpg",
-                         "sha256":  "de7260a1435bbe2fe4df483983e99c7742df42dce8ffc4524d51569c2498bb11",
+                         "sha256":  "8fcb40960854bb319e9088b79c8b9b9face3590394eeb0a3ec99ea2bdc442975",
                          "caption":  "The Boeing 757"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/b757-cabin.jpg",
-                         "sha256":  "6411fb3863f49415bf96b97e09724f0e7fc20dd19ac5a586037efcce136fa6b6",
-                         "caption":  "Inside the 757: walk from the doors to the flight deck"
+                         "sha256":  "67459e37065e62ba73e45aac883127d6ec10723101fc203cf40bda5663906d64",
+                         "caption":  "Inside the 757: soft seats, round lockers, and you can walk to the flight deck"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/su27.jpg",
-                         "sha256":  "e54a747caefdd41923f8e6e9bd05d1c9a2a8c681d327433db0625d78947ac0ba",
+                         "sha256":  "32ad59d9fe071f2b2c4a227f304758753b566f7927f6ee324455c33349321dae",
                          "caption":  "The Su-27"
                      },
                      {
@@ -293,13 +313,8 @@
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/twinjet.jpg",
-                         "sha256":  "2ee04b47a258ba68373d89b80ae167a7be12cd2166072321678f0601d55b4a02",
-                         "caption":  "The twin-engine airliner on the 2 km runway"
-                     },
-                     {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/hard-landing.jpg",
-                         "sha256":  "168d59c596c9e30e7f5f464dfc9271597e832a8182bf6f88109e965541a26ffa",
-                         "caption":  "A hard landing: the rear fuselage breaks off and fire breaks out"
+                         "sha256":  "2936a173398ed2a2ebce114a1bc22825663b72058ed5bc28aed2f78c2647d1dd",
+                         "caption":  "The twin-engine airliner on the runway"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/city.jpg",
@@ -308,6 +323,41 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.5",
+                     "date":  "2026-12-31",
+                     "title":  "Real metal",
+                     "items":  [
+                                   {
+                                       "title":  "Every plane looks like metal",
+                                       "text":  "New skins on all planes: riveted panels that catch the light one by one, clear coat on the airliners, dull and worn paint on the bombers, chips, streaks and bare metal at the edges."
+                                   },
+                                   {
+                                       "title":  "Planes bend",
+                                       "text":  "In a crash the metal now folds, creases and crumples and stays on the plane. The skin no longer comes off in plates, and noses, bellies and wings give way where they are hit. Bent bodies wrinkle instead of splitting open."
+                                   },
+                                   {
+                                       "title":  "New models",
+                                       "text":  "The fighters, the bombers, the SR-71 and the light aircraft are built again in Blender, like the F-14 and the MiG-29 before them. The airliners have new noses, windows, tails and engines."
+                                   },
+                                   {
+                                       "title":  "Cockpits in the right size",
+                                       "text":  "Panels, seats, windows and controls of every cockpit now have the proportions of the real ones, seen from where the pilot really sits, with used paint, readable dials and switches you can click."
+                                   },
+                                   {
+                                       "title":  "Cabins to sit in",
+                                       "text":  "Soft seats, curved lockers, cabin lighting and daylight at the windows in all airliners, and better looking people."
+                                   },
+                                   {
+                                       "title":  "Better behaved in the air",
+                                       "text":  "The fighters stop softly at the steepest angle their wings can fly, and the light aircraft keeps its nose where you leave it."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.5, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.4",
                      "date":  "2026-12-29",
