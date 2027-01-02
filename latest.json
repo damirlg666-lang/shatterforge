@@ -1,21 +1,21 @@
 {
     "format":  1,
-    "version":  "2.8",
+    "version":  "2.9",
     "date":  "2027-01-01",
     "windows":  {
-                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Windows.zip",
-                    "size":  314177548,
-                    "sha256":  "d6dac1b54e98d9d60c4654b3656a372485db317fa227537aed3b14e1222aac38",
-                    "unpacked":  1070258666
+                    "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.9/Shatterforge-Windows.zip",
+                    "size":  314182366,
+                    "sha256":  "dbb2bb2258428c777fd0f5e39eddad9d6e338cd3b2e47851b904bc1dbca79a6c",
+                    "unpacked":  1070271466
                 },
     "mac":  {
-                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Mac.zip",
-                "size":  323248554,
-                "sha256":  "7934cddbf1bfc7d763cdbf4996121f878a0327b04c0d685eec2c3c02acc4a1aa",
-                "unpacked":  1088918319
+                "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.9/Shatterforge-Mac.zip",
+                "size":  323253388,
+                "sha256":  "c1ff54c621d270aba1d37414ddf36994042e5fb819a6e339f6da99f63fab22a1",
+                "unpacked":  1088931119
             },
     "launcher":  {
-                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.8/Shatterforge-Launcher.exe",
+                     "url":  "https://github.com/damirlg666-lang/shatterforge/releases/download/v2.9/Shatterforge-Launcher.exe",
                      "size":  363520,
                      "sha256":  "b122787c1d61c616ae60c2a80abef8fb7c9f721ec9c21a530b1c176194c85f08",
                      "version":  "1.0.0.0"
@@ -27,9 +27,9 @@
                          "caption":  "Flares against heat seeking missiles (N)"
                      },
                      {
-                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/plates-737.jpg",
-                         "sha256":  "0c8c072c998cc0f4327547a486671bde18e22f996c6cbe72122119831d3c0a13",
-                         "caption":  "Plates fly off the skin and show the frame underneath"
+                         "url":  "https://damirlg666-lang.github.io/shatterforge/news/pieces-737.jpg",
+                         "sha256":  "f1406b3ab1660c2e16a13c233619fbb1c99d8075876004411ab4349b2cfef132",
+                         "caption":  "The nose is crushed and small pieces lie all over the runway"
                      },
                      {
                          "url":  "https://damirlg666-lang.github.io/shatterforge/news/break-737.jpg",
@@ -338,6 +338,29 @@
                      }
                  ],
     "news":  [
+                 {
+                     "version":  "2.9",
+                     "date":  "2027-01-01",
+                     "title":  "Crashes leave small pieces",
+                     "items":  [
+                                   {
+                                       "title":  "Crushed parts are gone",
+                                       "text":  "Noses, tails and wing tips that are really crushed disappear, and small pieces of them fly off and lie about: bits of skin with their paint, frames, pipes and equipment."
+                                   },
+                                   {
+                                       "title":  "The skin stays on",
+                                       "text":  "The thin metal plates no longer come off a plane. They end in a ragged edge where the plane is torn, and explosions blow ragged holes in them."
+                                   },
+                                   {
+                                       "title":  "Burnt metal stays burnt",
+                                       "text":  "Soot and scorched paint stay on the wreck, and on the small pieces too. Fire no longer makes plates drop off."
+                                   },
+                                   {
+                                       "title":  "Same version",
+                                       "text":  "Everyone in a game needs version 2.9, so update before you play together."
+                                   }
+                               ]
+                 },
                  {
                      "version":  "2.8",
                      "date":  "2027-01-01",
